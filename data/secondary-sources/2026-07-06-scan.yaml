@@ -1,0 +1,123 @@
+meta:
+  scan_date: "2026-07-06"
+  automation: un80-landscape-monitor
+  disclaimer: DRAFT - public secondary sources only; not an agreed UN position
+
+findings:
+  - source:
+      title: UNICC Strategic Framework 2024-2030
+      url: https://www.unicc.org/wp-content/uploads/2025/08/UNICC-Strategic-Framework-2024-2030_Publish.pdf
+      type: un_system
+    relevance: action_61
+    topic: shared_digital_foundations_operations_as_service
+    summary: >-
+      UNICC's public strategic framework positions the organization as the
+      primary strategic provider of common, trusted and cybersecure digital
+      foundations for the UN system. It defines modular shared foundations
+      spanning infrastructure, private cloud, specialized computing, digital
+      tools and platforms, cybersecurity, data and AI services, and expertise.
+      The framework explicitly includes Operations as a Service for network,
+      cloud, server and application management, private cloud scaling for UN
+      organizations, reusable components, and a centralized open-source hub for
+      UN-wide software reuse.
+    confidence: high
+
+  - source:
+      title: "Transforming Public Digital Identity: A Blockchain Case in Action from the UN System"
+      url: https://www.unicc.org/wp-content/uploads/2025/09/UNICCUNJSPF_Transforming-Public-Digital-Identity-2.pdf
+      type: un_system
+    relevance: action_62
+    topic: dce_identity_shared_service_model
+    summary: >-
+      The UNJSPF/UNICC white paper describes the Digital Certificate of
+      Entitlement as a blockchain-supported proof-of-life and digital identity
+      solution for more than 70,000 UNJSPF clients across 24 member
+      organizations. It states that the solution is scalable and shareable for
+      other UN entities and international organizations, advocates collaborative
+      governance and standardized frameworks for cross-agency adoption, and
+      describes a proposed DCE-as-a-Service SaaS model with consortium
+      governance, cost-sharing and back-end system integrations.
+    confidence: high
+
+  - source:
+      title: "UN80 Initiative enters 'delivery phase', as Member States review progress on key work areas"
+      url: https://www.ungeneva.org/en/news-media/news/2026/04/117387/un80-initiative-enters-delivery-phase-member-states-review-progress
+      type: un_system
+    relevance: both
+    topic: public_un80_delivery_phase_shared_services_tap
+    summary: >-
+      The UN Geneva public news item reports that UN80 is entering a
+      delivery-focused phase and describes the technology work package in
+      operational terms: scaling shared services, reducing duplication, and
+      building a system-wide platform to accelerate digital and AI tools so the
+      UN is more connected and effective. The same item links the wider UN80
+      action plan to work packages, monthly Member State briefings and a public
+      dashboard.
+    confidence: medium
+
+  - source:
+      title: "UN CIO AI forum: Operationalizing AI across the United Nations system"
+      url: https://aiforgood.itu.int/event/un-cio-ai-forum-operationalizing-ai-across-the-united-nations-system/
+      type: un_system
+    relevance: both
+    topic: cio_tap_wp15_operational_ai_alignment
+    summary: >-
+      The public AI for Good/ITU event page frames AI as a foundational
+      capability for UN institutions and states that operationalizing AI requires
+      AI-ready data ecosystems, modern digital platforms and infrastructure,
+      trusted policy frameworks, new talent and stronger collaboration across
+      organizations. It explicitly references UN80, the Technology Accelerator
+      Platform and ICT collaboration and consolidation under WP15, and includes
+      agenda sessions on Technology and UN80, designing the TAP model, and
+      enterprise-level AI strategy.
+    confidence: medium
+
+  - source:
+      title: "Call For Applications: Join the UN Global Pulse Accelerator Programme"
+      url: https://www.uninnovation.network/challenges-calls/call-for-applications-join-the-un-global-pulse-accelerator-programme
+      type: un_system
+    relevance: action_62
+    topic: innovation_pipeline_scaling_pilots
+    summary: >-
+      The UN Innovation Network page describes the UN Global Pulse Accelerator
+      as a United Nations programme for turning promising UN-led pilots into
+      real-world impact at scale through adaptable delivery models and
+      future-fit strategies. The call is open to teams across the UN family with
+      piloted solutions and evidence of positive outcomes, providing a public
+      example of an innovation pipeline that TAP portfolio governance could
+      learn from or align with.
+    confidence: medium
+
+  - source:
+      title: UNHCR Innovation Accelerator
+      url: https://www.uninnovation.network/challenges-calls/unhcr-innovation-accelerator
+      type: un_system
+    relevance: action_62
+    topic: agency_innovation_pipeline_scale_pathway
+    summary: >-
+      The UN Innovation Network listing for the UNHCR Innovation Accelerator
+      describes a collaborative initiative for tested, high-potential innovations
+      to move from successful pilot implementation toward sustainable scale and
+      long-term operational impact. As a fresh agency-level pipeline listing, it
+      is relevant to TAP discovery and coordination because it illustrates the
+      continuing presence of entity-specific acceleration pathways that may need
+      visibility, reuse checks and interoperability with system-wide portfolios.
+    confidence: medium
+
+  - source:
+      title: Verifiable Credentials Data Model v2.1
+      url: https://www.w3.org/TR/vc-data-model-2.1/
+      type: standards_body
+    relevance: action_62
+    topic: verifiable_credentials_holder_issuer_verifier_model
+    summary: >-
+      W3C's May 2026 working draft describes an extensible data model for
+      verifiable credentials, including securing credentials against tampering
+      and a three-party issuer-holder-verifier ecosystem. It contrasts this
+      model with traditional federated identity providers by separating issuer
+      and holder roles, and it includes privacy, accessibility,
+      internationalization and conformance considerations. This is relevant
+      standards context for UN Digital ID and DCE-style identity services that
+      need interoperable credential exchange without binding users to a single
+      identity provider.
+    confidence: medium
