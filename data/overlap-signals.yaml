@@ -1,6 +1,6 @@
 # Signals of duplication and interoperability gaps (populated by automations)
 meta:
-  last_updated: "2026-06-22"
+  last_updated: "2026-07-06"
   disclaimer: Working document — public secondary evidence only
 
 signals:
@@ -84,4 +84,31 @@ signals:
       governance to prioritize reusable components over entity-specific builds.
     evidence_sources:
       - data/secondary-sources/2026-06-22-scan.yaml
+    confidence: high
+
+  - id: sig-2026-07-06-014
+    topic: unicc_digital_foundations_reuse_model
+    summary: >-
+      UNICC's public Strategic Framework 2024-2030 defines common digital
+      foundations for the UN system, including Operations as a Service for
+      network, cloud, server and application management, private cloud scaling,
+      a centralized open-source hub and reusable components. This is clear
+      Action 61 evidence that shared provider models can reduce duplicated
+      platform engineering while preserving UN-specific governance.
+    evidence_sources:
+      - data/secondary-sources/2026-07-06-scan.yaml
+    confidence: high
+
+  - id: sig-2026-07-06-015
+    topic: dce_identity_shared_service_interoperability
+    summary: >-
+      The UNJSPF/UNICC Digital Certificate of Entitlement white paper describes
+      a scalable and shareable identity platform, collaborative governance and
+      standardized frameworks for cross-agency adoption, plus a proposed
+      DCE-as-a-Service SaaS model with consortium governance, cost-sharing and
+      partner back-end integrations. This is direct Action 62 interoperability
+      evidence for evaluating digital identity services as reusable shared
+      components rather than isolated entity systems.
+    evidence_sources:
+      - data/secondary-sources/2026-07-06-scan.yaml
     confidence: high
