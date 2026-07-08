@@ -2,7 +2,7 @@
 
 **Status:** DRAFT — Working document  
 **Work Package:** 15 | Actions 61 & 62  
-**Last updated:** 2026-05-23 (first iteration review)  
+**Last updated:** 2026-07-08 (social monitor refresh)  
 **Auto-updated by:** Landscape monitor (Mon), Social monitor (Wed), Briefing compiler (1st), Webhook ingest (on demand)
 
 > This document might be updated as implementation progresses. It does not represent an agreed position, policy or decision of the United Nations.
@@ -88,6 +88,10 @@ TAP should **plug into ODET and the Digital Cooperation Portal** rather than cre
 | Low | 3 | WHO (keyword noise — refine matching) |
 
 Full detail: `reports/2026-05-23-social-scan-summary.md`
+
+**Social refresh (2026-07-08):** Public monitoring added seven material signals. New Action 62 signals include UN News coverage of children's rights in the AI age and AI accountability, UNESCO's Global Dialogue on AI Governance post, and UNCTAD's AI-linked investment signal. Cross-cutting Action 61/62 signals include UNICC's institutional LLM-RAG safety-evaluation paper, UNICC's Open Source Week contribution, and OICT's Open Source x AI Day post. Notion sync is pending because the Notion MCP server required authentication during the run.
+
+Full detail: `reports/2026-07-08-social-scan-summary.md`
 
 ---
 
