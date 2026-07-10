@@ -1,6 +1,6 @@
 # Maps every scheduled automation to research pillars and questions
 meta:
-  updated: "2026-06-29"
+  updated: "2026-07-10"
   source: automations/workflows.json + .github/workflows/
   disclaimer: DRAFT — schedules in UTC unless noted
 
@@ -233,7 +233,7 @@ jobs:
     tap_rq_ids: [RQ-015]
     workflow_file: .github/workflows/daily-digest-email.yml
     url: https://github.com/techpolicycomms/un80-wp15-research/actions/workflows/daily-digest-email.yml
-    note: Requires SMTP secrets; currently failing on HTML heredoc — fix pending
+    note: HTML via html_body_file (heredoc fix 2026-07-10)
     outputs:
       - Email to DIGEST_EMAIL_TO
     mappings:
@@ -241,3 +241,40 @@ jobs:
         research_question_refs: [0, 4]
         deliverable_ids: [kpi_framework]
         rationale: Distributes daily TAP/WP15 synthesis to research leads.
+
+  - id: dashboard_freshness_audit
+    name: Dashboard freshness audit
+    platform: github_actions
+    type: cron
+    schedule_cron: "0 7 * * 1"
+    schedule_human: "Monday 07:00 UTC (after landscape window)"
+    enabled: true
+    tap_rq_ids: [RQ-012, RQ-015]
+    workflow_file: .github/workflows/dashboard-freshness-audit.yml
+    url: https://github.com/techpolicycomms/un80-wp15-research/actions/workflows/dashboard-freshness-audit.yml
+    outputs:
+      - CI pass/fail on stale dashboard
+    mappings:
+      - pillar_id: hub_design
+        research_question_refs: [4, 6]
+        deliverable_ids: [kpi_framework, roadmap]
+        rationale: Prevents published dashboard lagging agent-collected data.
+
+  - id: export_corpus
+    name: Full corpus export
+    platform: github_actions
+    type: event
+    schedule_cron: null
+    schedule_human: "On demand — npm run export:corpus"
+    enabled: true
+    tap_rq_ids: [RQ-001, RQ-002, RQ-003, RQ-004, RQ-005, RQ-006, RQ-007, RQ-008, RQ-009, RQ-010, RQ-011, RQ-012, RQ-013, RQ-014, RQ-015]
+    workflow_file: scripts/export-full-corpus.mjs
+    url: https://github.com/techpolicycomms/un80-wp15-research/blob/main/data/exports/wp15-full-corpus.json
+    note: "Run locally or in agent postflight; output data/exports/wp15-full-corpus.json"
+    outputs:
+      - data/exports/wp15-full-corpus.json
+    mappings:
+      - pillar_id: innovation_landscape
+        research_question_refs: [0, 1, 2]
+        deliverable_ids: [actors_map]
+        rationale: Machine-readable archive of all collected evidence for handover.

@@ -1,0 +1,24 @@
+name: Dashboard freshness audit
+
+on:
+  schedule:
+    # Monday 07:00 UTC — after landscape agent window
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - run: npm ci
+      - run: npm run build:dashboard
+      - run: npm run check:freshness -- --strict

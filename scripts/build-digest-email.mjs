@@ -3,11 +3,13 @@
  * Build HTML email body from a daily digest markdown file.
  * Used by .github/workflows/daily-digest-email.yml
  */
-import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync, writeFileSync } from "node:fs";
 import { join, basename } from "node:path";
 
 const reportsDir = "reports";
-const argPath = process.argv[2];
+const htmlOutIdx = process.argv.indexOf("--html-out");
+const htmlOut = htmlOutIdx >= 0 ? process.argv[htmlOutIdx + 1] : null;
+const argPath = process.argv.find((a) => a.endsWith(".md") && !a.startsWith("--"));
 
 function findDigestPath() {
   if (argPath && existsSync(argPath)) return argPath;
@@ -60,4 +62,5 @@ ${mdToSimpleHtml(md)}
 <p style="color:#666;font-size:12px;">Automated from ${escapeHtml(repo)}. Human review required before external use.</p>
 </body></html>`;
 
-process.stdout.write(JSON.stringify({ date, path: file, html }));
+if (htmlOut) writeFileSync(htmlOut, html, "utf8");
+process.stdout.write(JSON.stringify({ date, path: file, html: htmlOut ? undefined : html }));

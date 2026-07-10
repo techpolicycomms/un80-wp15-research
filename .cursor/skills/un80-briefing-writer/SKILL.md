@@ -32,5 +32,6 @@ Follow the template sections: Why this matters, Our goal, Action 61, Action 62, 
 - Cite public sources with title and URL (Tier B–E)
 - Include **References** section with 2–4 peer-reviewed footnotes (Tier A) where analytical claims appear
 - Run `npm run verify:claims` on the draft; complete GPTZero review per `docs/ACADEMIC-RIGOUR.md`
+- Postflight: `npm ci && npm run validate && npm run build:dashboard && npm run check:freshness` — see `automations/agent-postflight.md`
 - Max 2–4 pages for Member State updates
 - Flag gaps where evidence is thin

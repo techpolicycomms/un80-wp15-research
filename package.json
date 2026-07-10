@@ -14,6 +14,10 @@
     "fetch:monitor": "npm run fetch:feeds && npm run check:monitor",
     "fetch:academic": "node scripts/fetch-academic-evidence.mjs",
     "verify:claims": "node scripts/prepare-claim-verification.mjs",
+    "prefetch:monitor": "node scripts/prefetch-monitor.mjs",
+    "check:freshness": "node scripts/check-dashboard-freshness.mjs",
+    "export:corpus": "node scripts/export-full-corpus.mjs",
+    "refresh:publish": "npm run validate && npm run build:dashboard && npm run check:freshness && npm run export:corpus",
     "serve:dashboard": "npx --yes serve dashboard/dist -p 3456"
   },
   "devDependencies": {

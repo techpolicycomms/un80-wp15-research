@@ -27,8 +27,8 @@ One run replaces the former Mon landscape, Wed social, and daily briefing slice.
 3. Social pass — `data/social-monitor/YYYY-MM-DD-social.yaml`, merge into `data/social-signals.yaml`
 4. Write **`reports/YYYY-MM-DD-daily-digest.md`** using `templates/daily-digest.md`
 5. On **1st of month**: also refresh `reports/YYYY-MM-member-state-update.md` (full Member State draft)
-6. `npm run validate && npm run build:dashboard && npm run verify:claims`
-7. Open PR titled `digest: daily WP15 — YYYY-MM-DD`
+6. `npm ci && npm run validate && npm run build:dashboard && npm run check:freshness && npm run verify:claims`
+7. Open PR titled `digest: daily WP15 — YYYY-MM-DD` (body must include `latestDataDate: YYYY-MM-DD`)
 8. Notion: row in Automation log; update Living Analysis if material signals
 9. Linear: `[run] Daily digest — YYYY-MM-DD`
 

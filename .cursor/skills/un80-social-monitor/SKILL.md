@@ -40,6 +40,14 @@ description: Monitor public news, X, Facebook, YouTube, LinkedIn, and Instagram 
 6. Notion Sources inbox + Living Analysis + Automation log
 7. Open PR if material WP15 signals found
 
+## Postflight (mandatory)
+
+```bash
+npm ci && npm run validate && npm run build:dashboard && npm run check:freshness
+```
+
+See `automations/agent-postflight.md`. PR body must include `latestDataDate: YYYY-MM-DD`.
+
 ## Value-add checks each run
 
 - **Watch list**: tier-1 agencies with zero WP15 signals in 14 days
