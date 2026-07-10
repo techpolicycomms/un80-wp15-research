@@ -10,9 +10,9 @@ Load and follow the skill at `.cursor/skills/un80-landscape-monitor/SKILL.md` an
    - Action 62: TAP, digital ID, expertise platforms, modern conferencing, innovation pipelines
 3. Create `data/secondary-sources/YYYY-MM-DD-scan.yaml` matching `data/schemas/secondary-source.schema.json`.
 4. Update `data/overlap-signals.yaml` only if clear duplication/interoperability evidence exists.
-5. Run `npm install && npm run validate && npm run build:dashboard`.
-6. If material changes: open a PR with summary using `templates/landscape-scan-summary.md`.
-7. If no material changes: do not open a PR; add a brief note in PR description template for the run log.
+5. Run `npm ci && npm run validate && npm run build:dashboard && npm run check:freshness` (see `automations/agent-postflight.md`).
+6. If material changes: open a PR with summary using `templates/landscape-scan-summary.md`. **PR body must include `latestDataDate: YYYY-MM-DD`.**
+7. If no material changes: do not open a PR; add a brief note in Linear for the run log.
 
 ## Linear (enable Linear MCP)
 

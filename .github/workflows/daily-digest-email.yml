@@ -23,13 +23,9 @@ jobs:
           GITHUB_SHA: ${{ github.sha }}
           GITHUB_REF_NAME: ${{ github.ref_name }}
         run: |
-          PAYLOAD=$(node scripts/build-digest-email.mjs)
-          echo "date=$(echo "$PAYLOAD" | node -e "process.stdout.write(JSON.parse(require('fs').readFileSync(0,'utf8')).date)")" >> "$GITHUB_OUTPUT"
-          {
-            echo 'html<<EOF'
-            echo "$PAYLOAD" | node -e "process.stdout.write(JSON.parse(require('fs').readFileSync(0,'utf8')).html)"
-            echo 'EOF'
-          } >> "$GITHUB_OUTPUT"
+          mkdir -p /tmp/digest-email
+          node scripts/build-digest-email.mjs --html-out /tmp/digest-email/body.html > /tmp/digest-email/payload.json
+          echo "date=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/tmp/digest-email/payload.json','utf8')).date)")" >> "$GITHUB_OUTPUT"
 
       - name: Send email
         uses: dawidd6/action-send-mail@v3
@@ -41,4 +37,4 @@ jobs:
           subject: UN80 WP15 Daily Digest (DRAFT) — ${{ steps.build.outputs.date }}
           to: ${{ secrets.DIGEST_EMAIL_TO }}
           from: ${{ secrets.DIGEST_EMAIL_FROM }}
-          html_body: ${{ steps.build.outputs.html }}
+          html_body_file: /tmp/digest-email/body.html

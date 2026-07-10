@@ -7,13 +7,13 @@ The webhook body is JSON. Validate against `data/schemas/webhook-ingest.schema.j
 1. Parse `payload`: title, url, topic, relevance, summary, submitted_by
 2. Verify URL is reachable and appears to be a **public** source
 3. Append to `data/secondary-sources/YYYY-MM-DD-ingest.yaml` (create if needed) as a new finding with confidence `medium` unless you can verify higher
-4. Run `npm install && npm run validate && npm run build:dashboard`
-5. Open PR: `data: ingest source — <title>`
+4. Run `npm ci && npm run validate && npm run build:dashboard && npm run check:freshness` (see `automations/agent-postflight.md`)
+5. Open PR: `data: ingest source — <title>` (include `latestDataDate` in body)
 6. Record source URL in Memories to prevent duplicate ingest
 
 ## On event `manual_refresh`
 
-Trigger the same data validation and dashboard rebuild without adding a source. Open PR only if dashboard output changed.
+Trigger the same data validation, dashboard rebuild, and freshness check without adding a source. Open PR only if dashboard output changed.
 
 ## On event `survey_wave_complete`
 

@@ -30,6 +30,14 @@ Load `.cursor/skills/un80-academic-evidence/SKILL.md` when adding scholarly fram
 3. Summary using `templates/landscape-scan-summary.md`
 4. Open PR if material changes; otherwise note "no material delta"
 
+## Postflight (mandatory)
+
+```bash
+npm ci && npm run validate && npm run build:dashboard && npm run check:freshness
+```
+
+See `automations/agent-postflight.md`. PR body must include `latestDataDate: YYYY-MM-DD`. Merge to `main` deploys GitHub Pages.
+
 ## Relevance tags
 
 - `action_61` — ICT consolidation, shared services, ICC

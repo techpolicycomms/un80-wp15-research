@@ -16,10 +16,11 @@ Load and follow `.cursor/skills/un80-social-monitor/SKILL.md` and `data/un-agenc
    - Top high-priority signals
    - Agencies with no recent WP15 signals (watch list)
    - Cross-links to related entries in `data/secondary-sources/` if URLs overlap
-7. Run `npm run validate && npm run build:dashboard`
-8. Open PR if material WP15 signals; add Notion rows to **Sources inbox** (data source `c3ac8601-780a-4ae4-bc0c-2d1b04f198f5`) with platform in Topic field
-9. Update Notion **WP15 Living Analysis** page with social + news signals section
-10. Log run in Notion **Automation log** (data source `cc79cb1c-a897-488b-b913-02ff159f05ef`)
+7. Run `npm ci && npm run validate && npm run build:dashboard && npm run check:freshness` (see `automations/agent-postflight.md`)
+8. Open PR if material WP15 signals; PR body must include `latestDataDate: YYYY-MM-DD`
+9. Add Notion rows to **Sources inbox** (data source `c3ac8601-780a-4ae4-bc0c-2d1b04f198f5`) with platform in Topic field
+10. Update Notion **WP15 Living Analysis** page with social + news signals section
+11. Log run in Notion **Automation log** (data source `cc79cb1c-a897-488b-b913-02ff159f05ef`)
 
 ## Linear (enable Linear MCP)
 

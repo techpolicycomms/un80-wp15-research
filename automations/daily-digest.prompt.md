@@ -15,8 +15,8 @@ Full instructions also in:
 3. **Social/news** — review registry in `data/un-agencies-social.yaml`; write `data/social-monitor/YYYY-MM-DD-social.yaml`; dedupe into `data/social-signals.yaml`
 4. **Daily digest** — write `reports/YYYY-MM-DD-daily-digest.md` using `templates/daily-digest.md` (required every run)
 5. **If today is the 1st of the month** — also refresh `reports/YYYY-MM-member-state-update.md` per briefing-compiler prompt
-6. `npm run validate && npm run build:dashboard && npm run verify:claims`
-7. **Open PR** `digest: daily WP15 — YYYY-MM-DD` (include digest even when no material delta)
+6. `npm ci && npm run validate && npm run build:dashboard && npm run check:freshness && npm run verify:claims` (see `automations/agent-postflight.md`)
+7. **Open PR** `digest: daily WP15 — YYYY-MM-DD` (include `latestDataDate: YYYY-MM-DD` in body; include digest even when no material delta)
 8. Notion: Automation log row; Living Analysis if material; Sources inbox for high-priority social URLs
 9. Linear MCP: `[run] Daily digest — YYYY-MM-DD` in **UN80 WP15 Research Hub**
 

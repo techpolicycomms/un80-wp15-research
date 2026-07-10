@@ -9,8 +9,8 @@ Load and follow `.cursor/skills/un80-briefing-writer/SKILL.md` and `.cursor/skil
 3. Draft `reports/YYYY-MM-member-state-update.md` using `templates/member-state-update.md`
 4. Include an "Public secondary evidence (this period)" section citing new sources since last report
 5. Add **References** footnotes from `data/academic-literature/wp15-core-references.yaml` (2–4 Tier A citations where appropriate)
-6. Run `npm run fetch:academic && npm run validate && npm run build:dashboard && npm run verify:claims`
-7. Open PR for human review (include link to `reports/verification/` claim checklist)
+6. Run `npm run fetch:academic && npm ci && npm run validate && npm run build:dashboard && npm run check:freshness && npm run verify:claims` (see `automations/agent-postflight.md`)
+7. Open PR for human review (include `latestDataDate: YYYY-MM-DD` and link to `reports/verification/` claim checklist)
 8. Create or update the corresponding **Notion** page:
    - Title: `UN80 WP15 — Member State Update (DRAFT) — YYYY-MM`
    - Mirror executive summary and action sections
