@@ -1021,4 +1021,149 @@ for (const artifact of ["data/tap-synthesis.json", "data/claim-ledger.jsonl"]) {
   if (existsSync(src)) copyFileSync(src, join(out, artifact.split("/").pop()));
 }
 
+patchTapSynthesisForDist(root, out, {
+  secondarySources,
+  socialScans,
+  academicFiles,
+  reports,
+  latestReportDate,
+});
+
 console.log("Dashboard built → dashboard/dist/");
+
+function pillarLabel(pillarId) {
+  const labels = {
+    innovation_landscape: "Innovation landscape",
+    needs_barriers_risks: "Needs & barriers",
+    signature_innovations: "Signature cases",
+    hub_design: "Hub design",
+  };
+  return labels[pillarId] ?? pillarId;
+}
+
+function buildNewFilesList({ secondarySources, socialScans, academicFiles, reports, cronMap }) {
+  const items = [];
+  const scans = [...secondarySources].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  for (const scan of scans.slice(0, 10)) {
+    items.push(`${scan.path} — ${scan.finding_count} findings (${scan.date ?? "undated"})`);
+  }
+  const social = socialScans
+    .filter((s) => s.path.includes("-social.yaml"))
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  for (const scan of social.slice(0, 6)) {
+    items.push(`${scan.path} — ${scan.signal_count} signals (${scan.date ?? "undated"})`);
+  }
+  for (const file of academicFiles.slice(0, 3)) {
+    items.push(`${file.path} — ${file.reference_count} references`);
+  }
+  for (const report of reports.slice(0, 8)) {
+    items.push(`${report.path} — ${report.category} (${report.date ?? "undated"})`);
+  }
+  if (cronMap) {
+    items.push(`data/cron-research-map.yaml — ${cronMap.jobs?.length ?? 0} automations mapped (${cronMap.meta?.updated})`);
+    items.push("data/research-plan.yaml — StS 2.0 four-pillar research framework");
+  }
+  return [...new Set(items)];
+}
+
+function buildRqCronFeed(jobs) {
+  const feed = {};
+  for (const job of jobs ?? []) {
+    for (const rqId of job.tap_rq_ids ?? []) {
+      if (!feed[rqId]) feed[rqId] = [];
+      feed[rqId].push({
+        id: job.id,
+        name: job.name,
+        enabled: job.enabled,
+        schedule: job.schedule_human,
+        platform: job.platform,
+      });
+    }
+  }
+  return feed;
+}
+
+function buildCronCadence(jobs) {
+  return (jobs ?? []).map((job) => ({
+    day: job.schedule_human || job.type,
+    task: `${job.enabled ? "Active" : "Inactive"} — ${job.name} → ${(job.mappings ?? [])
+      .map((m) => pillarLabel(m.pillar_id))
+      .filter((v, i, a) => a.indexOf(v) === i)
+      .join(", ")}`,
+    jobId: job.id,
+    platform: job.platform,
+    enabled: job.enabled,
+    tap_rq_ids: job.tap_rq_ids ?? [],
+  }));
+}
+
+function patchTapSynthesisForDist(root, out, ctx) {
+  const tapSynthPath = join(root, "data/tap-synthesis.json");
+  const distPath = join(out, "tap-synthesis.json");
+  if (!existsSync(tapSynthPath)) return;
+
+  const synth = JSON.parse(readFileSync(tapSynthPath, "utf8"));
+  let cronMap = null;
+  let researchPlan = null;
+  try {
+    cronMap = readYaml(join(root, "data/cron-research-map.yaml"));
+    researchPlan = readYaml(join(root, "data/research-plan.yaml"));
+  } catch {
+    /* optional */
+  }
+
+  const latestScanDate = ctx.secondarySources
+    .map((s) => s.date)
+    .filter(Boolean)
+    .sort()
+    .reverse()[0];
+  const latestSocialDate = ctx.socialScans
+    .filter((s) => s.path.includes("-social.yaml"))
+    .map((s) => s.date)
+    .filter(Boolean)
+    .sort()
+    .reverse()[0];
+  const latestDataDate = [ctx.latestReportDate, latestScanDate, latestSocialDate]
+    .filter(Boolean)
+    .sort()
+    .reverse()[0];
+
+  const builtAt = new Date().toISOString();
+  synth.newFiles = buildNewFilesList({ ...ctx, cronMap });
+  synth.provenance = {
+    ...(synth.provenance ?? {}),
+    generatedAt: builtAt,
+    dashboardBuiltAt: builtAt,
+    latestDataDate: latestDataDate ?? null,
+    synthesisOrchestratedAt: synth.provenance?.generatedAt ?? null,
+    dataRefreshNote: latestDataDate
+      ? `Public secondary data through ${latestDataDate}; dashboard rebuilt ${builtAt.slice(0, 10)}`
+      : `Dashboard rebuilt ${builtAt.slice(0, 10)}`,
+  };
+
+  if (cronMap?.jobs) {
+    synth.cronJobs = cronMap.jobs;
+    synth.rqCronFeed = buildRqCronFeed(cronMap.jobs);
+    synth.agentLoop = {
+      ...(synth.agentLoop ?? {}),
+      cadence: buildCronCadence(cronMap.jobs),
+      researchCadenceNote:
+        "Cursor cloud agents + GitHub Actions — mapped to StS 2.0 pillars and RQ-001–RQ-015 in data/cron-research-map.yaml",
+    };
+  }
+
+  if (researchPlan) {
+    synth.researchPlan = {
+      meta: researchPlan.meta,
+      pillars: (researchPlan.pillars ?? []).map((p) => ({
+        id: p.id,
+        title: p.title,
+        color: p.color,
+        research_questions: p.research_questions,
+      })),
+      pillar_rq_map: cronMap?.pillar_rq_map ?? {},
+    };
+  }
+
+  writeFileSync(distPath, JSON.stringify(synth, null, 2));
+}

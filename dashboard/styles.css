@@ -303,6 +303,12 @@ a { color: var(--slate-deep); }
 .cad { border: 1px solid var(--line); border-top: 3px solid var(--slate); border-radius: 6px; padding: 12px; background: var(--panel); }
 .cad-day { font-family: var(--mono); font-size: 11px; color: var(--slate-deep); font-weight: 600; margin-bottom: 6px; }
 .cad-task { font-size: 12.5px; color: var(--ink-soft); }
+.cad-rq { font-family: var(--mono); font-size: 11px; color: var(--slate-deep); margin-top: 6px; }
+.cad-off { opacity: 0.55; border-top-color: var(--line); }
+.rq-cron { margin-top: 8px; font-size: 12px; }
+.rq-cron .ev.cron-on { background: #e8f5ee; color: #1a5c3a; }
+.rq-cron .ev.cron-off { background: #f3f3f3; color: #666; text-decoration: line-through; }
+.prov-note { font-size: 12px; color: var(--ink-soft); margin: 8px 0 0; grid-column: 1 / -1; }
 
 /* ---- 07 Sources ---- */
 .source-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }

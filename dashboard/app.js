@@ -135,7 +135,16 @@ function renderCollectedJobs(c) {
 
 function renderNewFiles(d) {
   const ul = $("#file-list");
+  ul.replaceChildren();
   (d.newFiles || []).forEach((f) => ul.append(el("li", null, f)));
+  const latest = d.provenance?.latestDataDate;
+  const built = d.provenance?.dashboardBuiltAt?.slice(0, 10) ?? d.provenance?.generatedAt?.slice(0, 10);
+  const lede = $("#new-files-lede");
+  if (lede) {
+    lede.textContent = latest
+      ? `Source provenance refreshed through ${latest} (dashboard built ${built}).`
+      : `Source provenance refreshed ${built}.`;
+  }
 }
 
 function renderResearch(d, ledger) {
@@ -171,6 +180,21 @@ function renderResearch(d, ledger) {
       const ev = el("div", "rq-evidence");
       q.evidence.forEach((e) => ev.append(el("span", "ev", e)));
       meta.append(ev);
+    }
+    const cronFeed = (d.rqCronFeed || {})[q.id] || [];
+    if (cronFeed.length) {
+      const cr = el("div", "rq-cron");
+      cr.append(el("b", null, "Fed by: "));
+      cronFeed.forEach((job) => {
+        cr.append(
+          el(
+            "span",
+            `ev cron-${job.enabled ? "on" : "off"}`,
+            `${job.name} (${job.schedule})`
+          )
+        );
+      });
+      meta.append(cr);
     }
     body.append(meta);
 
@@ -214,6 +238,7 @@ function renderEvidence(d) {
 
 function renderAgents(d) {
   const flow = $("#agent-flow");
+  flow.replaceChildren();
   (d.agentLoop?.agents || []).forEach((a) => {
     const li = el("li", "agent");
     const txt = el("div");
@@ -221,10 +246,16 @@ function renderAgents(d) {
     li.append(txt);
     flow.append(li);
   });
+  const note = $("#cron-note");
+  if (note) note.textContent = d.agentLoop?.researchCadenceNote || "";
   const cad = $("#cadence");
+  cad.replaceChildren();
   (d.agentLoop?.cadence || []).forEach((c) => {
-    const box = el("div", "cad");
+    const box = el("div", `cad${c.enabled === false ? " cad-off" : ""}`);
     box.append(el("div", "cad-day", c.day), el("div", "cad-task", c.task));
+    if (c.tap_rq_ids?.length) {
+      box.append(el("div", "cad-rq", `RQ: ${c.tap_rq_ids.join(", ")}`));
+    }
     cad.append(box);
   });
 }
@@ -267,14 +298,29 @@ function renderProvenance(d) {
   });
   if (p.generatedAt) {
     const when = el("div", "prov-pill");
-    when.append(document.createTextNode("generated"), el("span", "st", p.generatedAt.slice(0, 16).replace("T", " ")));
+    when.append(document.createTextNode("dashboard built"), el("span", "st", p.dashboardBuiltAt?.slice(0, 16).replace("T", " ") || p.generatedAt.slice(0, 16).replace("T", " ")));
     body.append(when);
+  }
+  if (p.latestDataDate) {
+    const dataWhen = el("div", "prov-pill");
+    dataWhen.append(document.createTextNode("data through"), el("span", "st", p.latestDataDate));
+    body.append(dataWhen);
+  }
+  if (p.synthesisOrchestratedAt) {
+    const orch = el("div", "prov-pill");
+    orch.append(document.createTextNode("orchestrator"), el("span", "st", p.synthesisOrchestratedAt.slice(0, 16).replace("T", " ")));
+    body.append(orch);
+  }
+  if (p.dataRefreshNote) {
+    const note = el("p", "prov-note", p.dataRefreshNote);
+    body.append(note);
   }
   // Rail status line
   const ran = (p.stages && Object.entries(p.stages).filter(([, v]) => v === "live").map(([k]) => k)) || [];
+  const latest = p.latestDataDate || p.dashboardBuiltAt?.slice(0, 10) || p.generatedAt?.slice(0, 10);
   $("#rail-status").textContent = ran.length
-    ? `Live: ${ran.join(", ")}${p.generatedAt ? ` · ${p.generatedAt.slice(0, 10)}` : ""}`
-    : "Curated baseline";
+    ? `Live: ${ran.join(", ")} · data ${latest ?? "—"}`
+    : `Data ${latest ?? "—"} · curated baseline`;
 }
 
 /* ---- Scroll-spy for the rail ---- */
