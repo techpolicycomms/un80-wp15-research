@@ -1,0 +1,90 @@
+meta:
+  scan_date: "2026-07-13"
+  automation: un80-landscape-monitor
+  disclaimer: DRAFT — public secondary sources only
+
+findings:
+  - source:
+      title: HLCM Far-Reaching Efficiency Initiatives
+      url: https://unsceb.org/topics/hlcm-far-reaching-efficiency-initiatives
+      type: un_system
+    relevance: both
+    topic: common_services_ai_language_identity_erp
+    summary: >-
+      The public CEB/HLCM efficiency page adds specific shared-service detail
+      beyond core ICT procurement: a UN-wide common initiative for AI-powered
+      language services is intended to coordinate policy and technical
+      approaches while avoiding duplication across entities; UN Digital ID adds
+      single sign-on, system-wide job applications, digital badges and salary
+      payments to replace fragmented legacy systems; and ERP-as-a-Service is
+      framed as a shared model to reduce duplication and improve
+      interoperability. This links Action 61 consolidation with Action 62 TAP
+      use cases around modern conferencing, digital ID and reusable platforms.
+    confidence: high
+
+  - source:
+      title: Report on the Operational Use of AI in the UN System
+      url: https://unsceb.org/sites/default/files/2025-01/Report%20on%20the%20Operational%20Use%20of%20AI%20in%20the%20UN%20System.pdf
+      type: un_system
+    relevance: action_62
+    topic: ai_portfolio_baseline_and_prioritization
+    summary: >-
+      The public CEB/HLCM Task Force report identifies existing mechanisms and
+      initiatives for pooling AI technical capacity and knowledge sharing across
+      the UN system. It aggregates 716 AI and AI-related projects from more than
+      50 entities, classifies 363 as use cases and solutions, and reports that
+      325 of those use cases are customized solutions while only 38 use
+      commodity components. It also describes the DTN GenAI Community of
+      Practice PRISM framework for scoring and prioritizing AI use cases,
+      providing a public baseline for TAP portfolio governance and reuse.
+    confidence: high
+
+  - source:
+      title: VCALM v1.0
+      url: https://www.w3.org/TR/vcalm/
+      type: standards_body
+    relevance: action_62
+    topic: credential_lifecycle_api_interoperability
+    summary: >-
+      The W3C Verifiable Credential API for Lifecycle Management Working Draft
+      specifies HTTP APIs and protocols for issuing, verifying, presenting and
+      managing verifiable credentials. It distinguishes single-security-domain
+      APIs from cross-domain role interactions, states that standardized APIs
+      are vital for protocol interoperability, and notes that common
+      architectures can reduce vendor lock-in and switching costs. This is
+      relevant standards evidence for TAP digital ID and credential exchange
+      design.
+    confidence: medium
+
+  - source:
+      title: "Open Source for AI and Emerging Technologies - UN Open Source Week 2026 (Part 1) | UN Web TV"
+      url: https://webtv.un.org/en/asset/k14/k14ej1ucqu
+      type: un_system
+    relevance: both
+    topic: open_source_ai_dpi_collaboration_pipeline
+    summary: >-
+      The UN Web TV page for UN Open Source Week 2026 describes open source as
+      supporting digital cooperation, innovation and sustainable public
+      infrastructure, with sessions on AI, Digital Public Infrastructure and
+      Open Source Program Offices. It states that the event is co-organized by
+      ODET and OICT and convenes UN Member States, agencies, private sector,
+      civil society and technical communities to bridge policy and practical
+      implementation. This is public pipeline evidence for TAP-adjacent AI/DPI
+      collaboration and Action 61/62 reuse design.
+    confidence: medium
+
+  - source:
+      title: "Open Source Program Offices for Good - UN Open Source Week 2026 (Part 6) | UN Web TV"
+      url: https://webtv.un.org/en/asset/k1i/k1i4m11zkv
+      type: un_system
+    relevance: both
+    topic: ospo_capacity_and_reuse_model
+    summary: >-
+      The UN Web TV page for OSPOs for Good frames Open Source Program Offices
+      as mechanisms to advance sustainable development and digital
+      transformation, accelerate open-source adoption across UN agencies,
+      governments and private sector institutions, and mobilize capacity
+      building and global knowledge sharing. The source supports Action 62
+      innovation-pipeline design and Action 61 shared-platform governance by
+      emphasizing reusable open-source capacity rather than isolated builds.
+    confidence: medium

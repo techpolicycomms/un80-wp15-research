@@ -1,6 +1,6 @@
 # Signals of duplication and interoperability gaps (populated by automations)
 meta:
-  last_updated: "2026-06-22"
+  last_updated: "2026-07-13"
   disclaimer: Working document — public secondary evidence only
 
 signals:
@@ -84,4 +84,32 @@ signals:
       governance to prioritize reusable components over entity-specific builds.
     evidence_sources:
       - data/secondary-sources/2026-06-22-scan.yaml
+    confidence: high
+
+  - id: sig-2026-07-13-016
+    topic: common_service_roadmap_duplication_controls
+    summary: >-
+      Public CEB/HLCM efficiency material describes multiple shared-service
+      initiatives with explicit duplication and interoperability rationales:
+      AI-powered language services should coordinate policy and technical
+      approaches while avoiding duplication across entities; UN Digital ID should
+      replace fragmented legacy systems; and ERP-as-a-Service should reduce
+      duplication and improve interoperability. This is clear cross-work-package
+      evidence for aligning Action 61 shared providers with Action 62 TAP use
+      cases.
+    evidence_sources:
+      - data/secondary-sources/2026-07-13-scan.yaml
+    confidence: high
+
+  - id: sig-2026-07-13-017
+    topic: ai_portfolio_custom_solution_reuse_gap
+    summary: >-
+      The public CEB/HLCM operational AI report aggregates 716 AI-related
+      projects across more than 50 UN entities and reports that 325 of 363 AI
+      use cases and solutions are customized rather than commodity-based. Paired
+      with the DTN GenAI PRISM prioritization framework, this provides clear
+      public evidence that TAP portfolio governance should screen for reusable
+      shared AI components and avoid parallel bespoke builds.
+    evidence_sources:
+      - data/secondary-sources/2026-07-13-scan.yaml
     confidence: high
