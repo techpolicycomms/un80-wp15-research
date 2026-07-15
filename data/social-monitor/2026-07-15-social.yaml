@@ -1,0 +1,196 @@
+meta:
+  scan_date: "2026-07-15"
+  automation: cursor-weekly-social-monitor
+  disclaimer: DRAFT - public official posts and pages only; not agreed UN position
+  platforms: [news, youtube, x, facebook]
+  signal_counts:
+    total_reviewed_signals: 18
+    rss_feed_signals: 13
+    youtube_signals: 0
+    x_signals: 0
+    facebook_signals: 5
+    high_priority_raw_hits: 10
+    material_new_signals: 4
+    material_existing_signals_cross_checked: 3
+    likely_false_positive_or_non_material: 7
+  source_files:
+    feeds: data/social-monitor/2026-07-15-feeds.yaml
+    registry: data/un-agencies-social.yaml
+    rollup: data/social-signals.yaml
+  agent_review_note: >-
+    Ran npm run fetch:youtube, which delegates to the public RSS monitor and
+    wrote data/social-monitor/2026-07-15-feeds.yaml. Six of 12 feeds responded;
+    UNICEF and UNDP YouTube RSS were available but produced no keyword hits,
+    while six other registered YouTube endpoints returned HTTP 404. X review
+    used low-volume public direct checks and targeted web searches for official
+    registry handles and monitoring keywords; direct X profile fetches returned
+    HTTP 403 and no confirmed new indexable status URLs were found. Facebook
+    review used public page and post fetches plus targeted public search only;
+    current official OICT, ITU, UN, UNICEF, WHO, UNHCR, UNESCO, and UN Women
+    surfaces were spot-checked, with registry-wide keyword searches used for
+    the remaining pages. No private data, authenticated sessions, APIs, or
+    high-volume scraping were used. Notion MCP was unavailable (needsAuth), so
+    Sources inbox and Living Analysis updates could not be completed in-agent.
+
+signals:
+  - platform: news
+    agency: UN News (all topics)
+    title: People continue to stand by refugees, Gen Z shows most empathy
+    url: https://news.un.org/feed/view/en/story/2026/07/1167934
+    matched_keywords: [ict]
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is not a WP15 ICT signal; "ict" appears only as a substring inside "conflict".
+
+  - platform: news
+    agency: UN Global Pulse
+    title: "Transforming Development: AI, Innovation & Partnerships for the Sustainable Development Goals (SDGs)"
+    url: https://www.unglobalpulse.org/transforming-development-ai-innovation-partnerships-for-the-sustainable-development-goals-sdgs/
+    matched_keywords: [artificial intelligence, innovation]
+    priority: medium
+    relevance: action_62
+    summary: Carry-forward official signal on AI, innovation, and partnerships for SDG delivery; relevant background for Action 62 demand sensing and accelerator framing.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: "Digital Foundations for the AI Era: UNICC at Leading Global Events"
+    url: https://www.unicc.org/news/2026/07/13/digital-foundations-for-the-ai-era-unicc-at-leading-global-events/
+    matched_keywords: [unicc, artificial intelligence, digital transformation, interoperability]
+    priority: high
+    relevance: both
+    summary: New UNICC article says secure, governed, shared AI infrastructure is needed across organizations and links UNICC implementation capacity to UN80, UN 2.0, and the Global Digital Compact.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UNICC Contributes to UN Open Source Week 2026
+    url: https://www.unicc.org/news/2026/06/29/unicc-at-ospos2026/
+    matched_keywords: [unicc, artificial intelligence, innovation]
+    priority: high
+    relevance: both
+    summary: Carry-forward signal linking UNICC to open-source programme-office practice, AI, and reusable system tools; cross-checked because the URL was not yet on the main-branch rollup.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UNICC Hosts AI-Driven Crisis Simulation During Geneva Cyber Week
+    url: https://www.unicc.org/news/2026/05/15/unicc-hosts-ai-driven-crisis-simulation-during-geneva-cyber-week/
+    matched_keywords: [unicc, artificial intelligence, cybersecurity]
+    priority: high
+    relevance: action_61
+    summary: Carry-forward shared cybersecurity-capacity signal from UNICC; supports Action 61 analysis of security operations as a common ICT backbone capability.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UNICC Biennial Report 2024-2025
+    url: https://www.unicc.org/wp-content/uploads/2026/05/UNICC-2024-2025-Biennial-Report-1.pdf#new_tab
+    matched_keywords: [unicc, shared services, cloud, cybersecurity]
+    priority: high
+    relevance: action_61
+    summary: Carry-forward primary UNICC source for shared ICT service scale, institutional role, and Action 61 baseline context.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UN Virtual Worlds Day Calls for AI and Emerging Tech to Support Better City and Community Life
+    url: https://www.unicc.org/news/2026/05/13/un-virtual-worlds-day-calls-for-ai-and-emerging-tech-to-support-better-city-and-community-life/
+    matched_keywords: [unicc, artificial intelligence]
+    priority: high
+    relevance: both
+    summary: Carry-forward emerging-technology item linking UNICC infrastructure capacity with Action 62 innovation themes.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UN Innovation Update (April 2026)
+    url: https://www.uninnovation.network/innovation-library/un-innovation-update-april-2026#new_tab
+    matched_keywords: [unicc, innovation]
+    priority: high
+    relevance: action_62
+    summary: Carry-forward system innovation update relevant to TAP pipeline tracking and system-wide innovation demand signals.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: "Inspiring the Next Generation of Women in Tech: Girls in ICT Day"
+    url: https://www.unicc.org/news/2026/04/23/gict-day-celebration-2026/
+    matched_keywords: [unicc, ict]
+    priority: high
+    relevance: background_low
+    summary: Workforce and ICT-capability background from UNICC, but not a new material Action 61/62 development this week.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UNICC Recognized with Multiple UN-SWAP Awards for Sustained Performance on Gender Equality
+    url: https://www.unicc.org/news/2026/02/13/unicc-recognized-with-multiple-un-swap-awards-for-sustained-performance-on-gender-equality/
+    matched_keywords: [unicc]
+    priority: high
+    relevance: background_low
+    summary: Institutional UNICC RSS hit with limited substantive WP15 content beyond maintaining visibility of the shared-services provider.
+
+  - platform: news
+    agency: World Health Organization
+    title: WHO adds first diagnostic test for Ebola Bundibugyo virus to its Emergency Use Listing
+    url: https://www.who.int/news/item/02-07-2026-who-adds-first-diagnostic-test-for-ebola-bundibugyo-virus-to-its-emergency-use-listing
+    matched_keywords: [platform]
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is not a WP15 signal; "platform" appears in a diagnostic-test regulatory context, not ICT consolidation or TAP.
+
+  - platform: news
+    agency: World Health Organization
+    title: WHO urges scale up of newborn screening to improve early detection and care of birth defects
+    url: https://www.who.int/news/item/23-06-2026-who-urges-scale-up-of-newborn-screening-to-improve-early-detection-and-care-of-birth-defects
+    matched_keywords: [ict]
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is not a WP15 ICT signal; "ict" appears as an unrelated substring rather than a substantive ICT reference.
+
+  - platform: news
+    agency: World Health Organization
+    title: Open letter to leaders of G7, G20, BRICS and all nations on finalizing the WHO Pandemic Agreement's Pathogen Access and Benefit Sharing annex
+    url: https://www.who.int/news/item/15-06-2026-open-letter-to-leaders-of-g7-g20-brics-and-all-nations-on-finalizing-the-who-pandemic-agreement-s-pathogen-access-and-benefit-sharing-annex
+    matched_keywords: [technology, ict]
+    priority: low
+    relevance: background_low
+    summary: Official WHO item on PABS and pandemic governance; low-confidence WP15 relevance because technology references concern health countermeasures rather than ICT consolidation or TAP.
+
+  - platform: facebook
+    agency: UN Office of Information and Communications Technology
+    title: FireForm becomes a certified Digital Public Good
+    url: https://www.facebook.com/UnitedNationsUnite/posts/pfbid0d6p8i1AnVNRqvaCL74H12W1AUYH8QAFFMWiMUzdPShqeT3q1ZaKL9V2FXWDh1wVYl
+    matched_keywords: [artificial intelligence, innovation, digital public good]
+    priority: high
+    relevance: both
+    summary: New official OICT post shows a Reboot the Earth hackathon prototype maturing into a certified, locally deployable open-source AI Digital Public Good, a concrete TAP-style pathway from challenge to reusable solution.
+
+  - platform: facebook
+    agency: International Telecommunication Union
+    title: ITU launches standards initiative for trust and identity in agentic AI
+    url: https://www.facebook.com/ITU/posts/itu-launches-global-standards-initiative-to-build-trust-in-ai-behaviour-and-iden/1451100687050596/
+    matched_keywords: [artificial intelligence, digital identity, interoperability]
+    priority: high
+    relevance: action_62
+    summary: New official ITU Facebook signal on a focus group developing identity, trust, interoperability, credential, and security frameworks for autonomous AI agents.
+
+  - platform: facebook
+    agency: International Telecommunication Union
+    title: Robotics for Good Youth Challenge highlights innovative food-security solutions
+    url: https://www.facebook.com/ITU/posts/pfbid02o8TyVRdPPxoMQ3MeeAYRTNHrFraKFNMfqh5a9DqjRtoydCpUX1w67tH8p2fhrJcol
+    matched_keywords: [artificial intelligence, innovation]
+    priority: medium
+    relevance: background_low
+    summary: Current official ITU post provides a general innovation-pipeline signal through the AI for Good youth challenge, but does not establish a direct TAP or ICT-consolidation development.
+
+  - platform: facebook
+    agency: United Nations Secretariat
+    title: Human control over artificial intelligence on the battlefield
+    url: https://www.facebook.com/unitednations/posts/as-artificial-intelligence-moves-onto-the-battlefield-un-secretary-general-ant%C3%B3n/1463004675855553/
+    matched_keywords: [artificial intelligence]
+    priority: medium
+    relevance: action_62
+    summary: New official UN Facebook post records the Secretary-General's call to retain human control over life-and-death decisions as AI reaches military applications; relevant governance context for Action 62.
+
+  - platform: facebook
+    agency: United Nations Secretariat
+    title: Child Safety Pledge for unregulated AI
+    url: https://www.facebook.com/unitednations/posts/no-child-should-be-a-guinea-pig-for-unregulated-aias-artifical-intelligence-adva/1461416152681072/
+    matched_keywords: [artificial intelligence]
+    priority: medium
+    relevance: action_62
+    summary: Recent official UN post cross-checks the child-safety and accountability theme already identified in UN News; useful Action 62 context but not counted as a new distinct development.

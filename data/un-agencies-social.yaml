@@ -1,7 +1,7 @@
 # UN system public monitoring registry — social, news, and official channels
 # Scope: public posts and press releases only; WP15 Actions 61 & 62
 meta:
-  updated: "2026-05-22"
+  updated: "2026-07-15"
   version: 2
   disclaimer: Public secondary monitoring only — not agreed UN position
   platforms: [news, youtube, x, facebook, linkedin, instagram]
@@ -37,9 +37,9 @@ agencies:
     name: UN International Computing Centre
     tier: 1
     relevance: action_61
-    x_handle: UNICC
-    x_url: https://x.com/UNICC
-    facebook_url: https://www.facebook.com/UNICC.org
+    x_handle: unicc_ict
+    x_url: https://x.com/unicc_ict
+    facebook_url: https://www.facebook.com/unicc.ict
     linkedin_url: https://www.linkedin.com/company/unicc
     youtube_rss: null
     news_rss: https://www.unicc.org/feed/
