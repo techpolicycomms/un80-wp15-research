@@ -1,7 +1,7 @@
 meta:
-  last_updated: 2026-06-24
+  last_updated: 2026-07-15
   disclaimer: Public official posts only — DRAFT
-  total_signals: 30
+  total_signals: 40
 signals:
   - id: soc-2026-05-22-001
     date: 2026-05-22
@@ -382,9 +382,9 @@ signals:
     priority: high
     relevance: both
     summary: Official OICT Facebook post describes a Gartner Research Board UN
-      Partner Day focused on AI readiness, ICT governance, digital transformation,
-      process prioritization, scalable AI solutions, and coordinated UN ICT
-      governance.
+      Partner Day focused on AI readiness, ICT governance, digital
+      transformation, process prioritization, scalable AI solutions, and
+      coordinated UN ICT governance.
   - id: soc-2026-06-24-029
     date: 2026-06-24
     platform: facebook
@@ -400,8 +400,8 @@ signals:
     relevance: both
     summary: Official OICT Facebook post points to UN Open Source Week 2026,
       co-organized by ODET and OICT, with public materials on open source,
-      digital public infrastructure, AI, OSPOs, digital cooperation, and reusable
-      tools.
+      digital public infrastructure, AI, OSPOs, digital cooperation, and
+      reusable tools.
   - id: soc-2026-06-24-030
     date: 2026-06-24
     platform: facebook
@@ -414,6 +414,144 @@ signals:
       - Global Digital Compact
     priority: medium
     relevance: action_62
-    summary: Official ITU Facebook video promotes the 6-7 July Global Dialogue on
-      AI Governance in Geneva and links it to international cooperation and the
+    summary: Official ITU Facebook video promotes the 6-7 July Global Dialogue on AI
+      Governance in Geneva and links it to international cooperation and the
       Global Digital Compact.
+  - id: soc-2026-07-15-031
+    date: 2026-07-15
+    platform: news
+    agency: UN News (all topics)
+    title: People continue to stand by refugees, Gen Z shows most empathy
+    url: https://news.un.org/feed/view/en/story/2026/07/1167934
+    matched_keywords:
+      - ict
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is not a WP15 ICT signal; "ict" appears only as a
+      substring inside "conflict".
+  - id: soc-2026-07-15-032
+    date: 2026-07-15
+    platform: news
+    agency: UN International Computing Centre
+    title: "Digital Foundations for the AI Era: UNICC at Leading Global Events"
+    url: https://www.unicc.org/news/2026/07/13/digital-foundations-for-the-ai-era-unicc-at-leading-global-events/
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+      - digital transformation
+      - interoperability
+    priority: high
+    relevance: both
+    summary: UNICC says secure, governed, shared AI infrastructure is needed
+      across organizations and links implementation capacity to UN80, UN 2.0,
+      and the Global Digital Compact.
+  - id: soc-2026-07-15-033
+    date: 2026-07-15
+    platform: news
+    agency: UN International Computing Centre
+    title: UNICC Contributes to UN Open Source Week 2026
+    url: https://www.unicc.org/news/2026/06/29/unicc-at-ospos2026/
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+      - innovation
+    priority: high
+    relevance: both
+    summary: UNICC links its Open Source Week contribution to open-source
+      programme-office practice, AI, and reusable system tools.
+  - id: soc-2026-07-15-034
+    date: 2026-07-15
+    platform: news
+    agency: World Health Organization
+    title: WHO adds first diagnostic test for Ebola Bundibugyo virus to its
+      Emergency Use Listing
+    url: https://www.who.int/news/item/02-07-2026-who-adds-first-diagnostic-test-for-ebola-bundibugyo-virus-to-its-emergency-use-listing
+    matched_keywords:
+      - platform
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is not a WP15 signal; "platform" appears in a
+      diagnostic-test regulatory context, not ICT consolidation or TAP.
+  - id: soc-2026-07-15-035
+    date: 2026-07-15
+    platform: news
+    agency: World Health Organization
+    title: WHO urges scale up of newborn screening to improve early detection and
+      care of birth defects
+    url: https://www.who.int/news/item/23-06-2026-who-urges-scale-up-of-newborn-screening-to-improve-early-detection-and-care-of-birth-defects
+    matched_keywords:
+      - ict
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is not a WP15 ICT signal; "ict" appears as an
+      unrelated substring rather than a substantive ICT reference.
+  - id: soc-2026-07-15-036
+    date: 2026-07-15
+    platform: facebook
+    agency: UN Office of Information and Communications Technology
+    title: FireForm becomes a certified Digital Public Good
+    url: https://www.facebook.com/UnitedNationsUnite/posts/pfbid0d6p8i1AnVNRqvaCL74H12W1AUYH8QAFFMWiMUzdPShqeT3q1ZaKL9V2FXWDh1wVYl
+    matched_keywords:
+      - artificial intelligence
+      - innovation
+      - digital public good
+    priority: high
+    relevance: both
+    summary: An OICT Reboot the Earth hackathon prototype matured into a
+      certified, locally deployable open-source AI Digital Public Good, showing
+      a TAP-style pathway from challenge to reusable solution.
+  - id: soc-2026-07-15-037
+    date: 2026-07-15
+    platform: facebook
+    agency: International Telecommunication Union
+    title: ITU launches standards initiative for trust and identity in agentic AI
+    url: https://www.facebook.com/ITU/posts/itu-launches-global-standards-initiative-to-build-trust-in-ai-behaviour-and-iden/1451100687050596/
+    matched_keywords:
+      - artificial intelligence
+      - digital identity
+      - interoperability
+    priority: high
+    relevance: action_62
+    summary: ITU launched a focus group developing identity, trust,
+      interoperability, credential, and security frameworks for autonomous AI
+      agents.
+  - id: soc-2026-07-15-038
+    date: 2026-07-15
+    platform: facebook
+    agency: International Telecommunication Union
+    title: Robotics for Good Youth Challenge highlights innovative food-security solutions
+    url: https://www.facebook.com/ITU/posts/pfbid02o8TyVRdPPxoMQ3MeeAYRTNHrFraKFNMfqh5a9DqjRtoydCpUX1w67tH8p2fhrJcol
+    matched_keywords:
+      - artificial intelligence
+      - innovation
+    priority: medium
+    relevance: background_low
+    summary: Current official ITU post provides a general innovation-pipeline
+      signal through the AI for Good youth challenge, without establishing a
+      direct TAP or ICT-consolidation development.
+  - id: soc-2026-07-15-039
+    date: 2026-07-15
+    platform: facebook
+    agency: United Nations Secretariat
+    title: Human control over artificial intelligence on the battlefield
+    url: https://www.facebook.com/unitednations/posts/as-artificial-intelligence-moves-onto-the-battlefield-un-secretary-general-ant%C3%B3n/1463004675855553/
+    matched_keywords:
+      - artificial intelligence
+    priority: medium
+    relevance: action_62
+    summary: The Secretary-General called for human control over life-and-death
+      decisions as AI reaches military applications, adding current Action 62
+      governance context.
+  - id: soc-2026-07-15-040
+    date: 2026-07-15
+    platform: facebook
+    agency: United Nations Secretariat
+    title: Child Safety Pledge for unregulated AI
+    url: https://www.facebook.com/unitednations/posts/no-child-should-be-a-guinea-pig-for-unregulated-aias-artifical-intelligence-adva/1461416152681072/
+    matched_keywords:
+      - artificial intelligence
+    priority: medium
+    relevance: action_62
+    summary: Official UN post cross-checks the child-safety and accountability
+      theme already identified in UN News; useful Action 62 context rather than
+      a new distinct development.
