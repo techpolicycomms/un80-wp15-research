@@ -1,0 +1,85 @@
+meta:
+  scan_date: "2026-07-20"
+  automation: un80-landscape-monitor
+  disclaimer: DRAFT — public secondary sources only; not an agreed UN position
+
+findings:
+  - source:
+      title: "Digital Foundations for the AI Era: UNICC at Leading Global Events"
+      url: https://www.unicc.org/news/2026/07/13/digital-foundations-for-the-ai-era-unicc-at-leading-global-events/
+      type: un_system
+    relevance: both
+    topic: shared_foundational_ai_platforms
+    summary: >-
+      UNICC's public account of Geneva Digital Week says trusted, shared
+      foundations can reduce fragmentation and support secure AI deployment
+      across UN organizations. It describes three proposed foundational
+      platforms—an AI Factory, AI Gateway and AI Studio—and states that UNICC's
+      enterprise approach has moved from individual solutions toward shared
+      capabilities for multiple organizations. The same account links the
+      Digital Certificate of Entitlement and UN Digital ID to trust,
+      interoperability and secure digital services across the UN system.
+    confidence: high
+
+  - source:
+      title: UN Global Pulse Accelerator Programme Announces Fourth Cohort
+      url: https://www.unglobalpulse.org/un-global-pulse-accelerator-programme-announces-fourth-cohort/
+      type: un_system
+    relevance: action_62
+    topic: un_innovation_scaling_pipeline
+    summary: >-
+      UN Global Pulse reports 185 eligible applications from 45 UN entities for
+      the fourth cohort of its Accelerator Programme and identifies nine
+      selected UN-led teams. The programme combines a multidisciplinary expert
+      pool, structured scaling strategies, expert-panel review, grants,
+      mentoring and technical support. Every selected initiative uses data,
+      digital technology or responsible AI and is described as aligned with
+      UN80 priorities, providing a concrete public model for TAP pipeline
+      intake, triage and scale support.
+    confidence: high
+
+  - source:
+      title: "UN 2.0 Awards Ceremony | UN 2.0 Week 2026"
+      url: https://www.uninnovation.network/innovation-library/un-2-0-awards-ceremony-un-2-0-week-2026
+      type: un_system
+    relevance: action_62
+    topic: system_wide_innovation_discovery
+    summary: >-
+      The UN Innovation Network records that the inaugural UN 2.0 Awards
+      received more than 200 submissions and shortlisted 17 lighthouse projects
+      from headquarters, regional and country levels. The portfolio spans data,
+      digital transformation, innovation, strategic foresight and behavioural
+      science, offering a public discovery mechanism that TAP could connect to
+      when identifying mature solutions and avoiding a parallel intake channel.
+    confidence: medium
+
+  - source:
+      title: Innovation Factory - AI for Good
+      url: https://aiforgood.itu.int/about-us/innovation-factory/
+      type: un_system
+    relevance: action_62
+    topic: external_ai_acceleration_pipeline
+    summary: >-
+      ITU's AI for Good Innovation Factory is presented as a UN-based startup
+      pitching and acceleration platform that uses regional and sectoral
+      pitching, expert mentorship, investor and partner connections, and a
+      global finale to identify and scale practical AI solutions. Although it
+      focuses on external startups rather than internal UN solutions, its
+      staged selection and support model is relevant comparative evidence for
+      TAP innovation-pipeline design.
+    confidence: medium
+
+  - source:
+      title: AI for Good and WSIS Forum 2026 close with global push for AI for everyone
+      url: https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Geneva-Digital-Week-closing.aspx
+      type: un_system
+    relevance: action_62
+    topic: trusted_agentic_ai_identity_frameworks
+    summary: >-
+      ITU's Geneva Digital Week closing release announces a Focus Group on
+      Agentic AI to develop frameworks for trusted digital identity and
+      accountable agent behaviour across the AI lifecycle. This is adjacent
+      standards-development evidence for TAP digital identity and AI platform
+      work, particularly where human, organizational and machine identities
+      may need distinct but interoperable trust controls.
+    confidence: medium

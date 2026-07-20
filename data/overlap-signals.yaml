@@ -1,6 +1,6 @@
 # Signals of duplication and interoperability gaps (populated by automations)
 meta:
-  last_updated: "2026-06-22"
+  last_updated: "2026-07-20"
   disclaimer: Working document — public secondary evidence only
 
 signals:
@@ -84,4 +84,18 @@ signals:
       governance to prioritize reusable components over entity-specific builds.
     evidence_sources:
       - data/secondary-sources/2026-06-22-scan.yaml
+    confidence: high
+
+  - id: sig-2026-07-20-018
+    topic: shared_foundational_ai_platforms
+    summary: >-
+      UNICC states that trusted, shared digital foundations can reduce
+      fragmentation and describes an AI Factory, AI Gateway and AI Studio as
+      common capabilities for moving solutions to production, governing access
+      across models and providers, and building guarded AI agents. Its shift
+      from individual solutions toward capabilities serving multiple
+      organizations is clear reuse evidence for aligning Action 61 shared
+      infrastructure with Action 62 TAP portfolios.
+    evidence_sources:
+      - data/secondary-sources/2026-07-20-scan.yaml
     confidence: high
