@@ -1,0 +1,154 @@
+meta:
+  scan_date: "2026-07-27"
+  automation: un80-landscape-monitor
+  disclaimer: DRAFT — public secondary sources only; not an agreed UN position
+
+findings:
+  - source:
+      title: "UNICC and EPFL Lab Advance Responsible AI Through Joint Evaluation of LLM Safety"
+      url: https://www.unicc.org/news/2026/07/20/unicc-and-epfl-advance-responsible-ai-through-joint-evaluation-of-llm-safety/
+      type: un_system
+    relevance: action_62
+    topic: shared_institutional_ai_safety_evaluation
+    summary: >-
+      UNICC and EPFL's Machine Learning and Optimization Laboratory published a
+      white paper presenting a four-layer AI safety audit framework for
+      institutional LLM-RAG deployments, evaluated on UNICC's Apertus
+      open-source system. The public announcement states that the practical
+      evaluation framework can be adapted by the public sector, the UN system
+      and other international organizations to assess AI safety and reliability,
+      providing a reusable TAP-relevant expertise and assurance pattern rather
+      than entity-by-entity safety tooling.
+    confidence: high
+
+  - source:
+      title: UNICC Contributes to UN Open Source Week 2026
+      url: https://www.unicc.org/news/2026/06/29/unicc-at-ospos2026/
+      type: un_system
+    relevance: both
+    topic: opensource_reusable_components_and_ospo
+    summary: >-
+      UNICC's public Open Source Week account states that sustainable digital
+      transformation is built from reusable components, open standards and
+      open-source building blocks that can be adapted and shared across
+      organizations. It reports that UNICC established an Open Source Program
+      Office and Open Source Policy, hosts the UN Open Source Platform used
+      during the Tech Over Hackathon, and co-organized DPI sustainability
+      discussions with UNESCO and WHO. This is direct public evidence for
+      Action 61 shared digital foundations and Action 62 reuse-oriented
+      innovation pipelines.
+    confidence: high
+
+  - source:
+      title: Open Source at UNICC
+      url: https://www.unicc.org/open-source/
+      type: un_system
+    relevance: both
+    topic: opensource_reuse_reduces_duplication
+    summary: >-
+      UNICC's public open-source page states that open source reduces
+      duplication of effort, enables reuse of proven technologies and common
+      digital capabilities, and that UNICC is positioned to identify and promote
+      reuse across the UN and multilateral ecosystem. It lists open-source-
+      powered shared platforms including UN Partner Portal, UN Digital ID and
+      UNIQCloud, and describes the OSPO as governance for responsible adoption,
+      contribution and stewardship. This is clear duplication-avoidance and
+      interoperability evidence for Actions 61 and 62.
+    confidence: high
+
+  - source:
+      title: UNICC model lessons amid UN system-wide reforms
+      url: https://untoday.org/unicc-model-lessons-amid-un-system-wide-reforms/
+      type: think_tank
+    relevance: action_61
+    topic: shared_services_reuse_and_centres_of_excellence
+    summary: >-
+      The UN Today article presents UNICC as a long-standing shared ICT services
+      model relevant to UN80 consolidation. It states that UNICC builds
+      solutions that by default promote inter-agency collaboration, reuse of
+      digital components and avoidance of duplication, and that Centres of
+      Excellence systematize lessons in cybersecurity, hyperautomation and
+      payment technology. It also links UN 2.0 joint centres of excellence and
+      joint technology investment to scaling shared digital solutions.
+    confidence: medium
+
+  - source:
+      title: Digital foundations for the UN family
+      url: https://untoday.org/digital-foundations-for-the-un-family/
+      type: think_tank
+    relevance: both
+    topic: hybrid_cloud_digital_id_ai_hub_shared_services
+    summary: >-
+      In a public UN Today interview, UNICC's Director describes a shared
+      services model combining major public-cloud capabilities with
+      UNICC-managed private cloud (UNIQCloud) to preserve neutrality and vendor
+      independence. The interview also describes UN Digital ID as a secure
+      digital wallet for UN personnel across HR, medical, travel, security,
+      payroll and pension processes; the AI Hub with Sandbox and Academy as
+      shared AI capacity; and the Digital Hub of Treasury Solutions serving 13
+      UN agencies with high transaction volumes.
+    confidence: medium
+
+  - source:
+      title: gText
+      url: https://www.un.org/dgacm/en/content/gtext
+      type: un_system
+    relevance: action_62
+    topic: shared_ai_translation_conferencing_language_stack
+    summary: >-
+      DGACM's public gText page describes a uniform Internet-based language-tool
+      suite for translators at conference-servicing duty stations, regional
+      commissions and other UN entities. At its core, eLUNa provides
+      computer-assisted translation with reuse of previously translated text,
+      UNTERM terminology recognition and machine translation via Tapta4UN,
+      developed with WIPO. This is concrete public evidence of an existing
+      shared modern translation/conferencing language stack that TAP AI toolbox
+      work should align with to avoid parallel builds.
+    confidence: high
+
+  - source:
+      title: OpenID4VC High Assurance Interoperability Profile 1.0
+      url: https://openid.net/specs/openid4vc-high-assurance-interoperability-profile-1_0-final.html
+      type: standards_body
+    relevance: action_62
+    topic: high_assurance_digital_credential_interoperability
+    summary: >-
+      The OpenID Foundation final profile defines requirements for interoperable
+      high-assurance credential issuance and presentation using OpenID4VCI,
+      OpenID4VP, IETF SD-JWT VC and ISO mdoc, including presentation via the
+      W3C Digital Credentials API. It is designed so issuers, wallets and
+      verifiers can interoperate under common security and privacy requirements.
+      This is relevant standards evidence for TAP and UN Digital ID designs that
+      must avoid locking credential exchange to a single proprietary stack.
+    confidence: medium
+
+  - source:
+      title: UN-ETH Incubator
+      url: https://un-eth.ethz.ch/exchanges/un-eth-incubator.html
+      type: academic
+    relevance: action_62
+    topic: academic_innovation_matchmaking_pipeline
+    summary: >-
+      ETH Zurich's public UN-ETH Incubator page describes a co-design programme
+      that matchmakes UN system teams with ETH research groups around specific
+      use cases. The 2026 call closed on 5 July; the first edition received 53
+      proposals, selected about 10 for matchmaking, and launched successful
+      projects at the UN-ETH Forum. This is a public innovation-pipeline model
+      relevant to TAP demand sensing, expertise matching and external capacity
+      mobilization.
+    confidence: medium
+
+  - source:
+      title: "UN 2.0 Solutions Expo #7 Blockchain Edition"
+      url: https://www.uninnovation.network/innovation-library/un-2-0-solutions-expo-7-blockchain-edition
+      type: un_system
+    relevance: action_62
+    topic: blockchain_solution_discovery_pipeline
+    summary: >-
+      The UN Innovation Network library entry for the 17 July 2026 Solutions
+      Expo #7 presents a blockchain and distributed-ledger showcase of UN-system
+      tools and use cases supporting development, collaboration, transparency
+      and digital transformation. Practitioners are invited to connect and
+      exchange emerging practices, making the expo a continuing public analogue
+      for TAP-style solution discovery and practitioner matching.
+    confidence: medium
