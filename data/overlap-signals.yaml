@@ -1,6 +1,6 @@
 # Signals of duplication and interoperability gaps (populated by automations)
 meta:
-  last_updated: "2026-06-22"
+  last_updated: "2026-07-27"
   disclaimer: Working document — public secondary evidence only
 
 signals:
@@ -84,4 +84,32 @@ signals:
       governance to prioritize reusable components over entity-specific builds.
     evidence_sources:
       - data/secondary-sources/2026-06-22-scan.yaml
+    confidence: high
+
+  - id: sig-2026-07-27-019
+    topic: unicc_opensource_reuse_duplication_controls
+    summary: >-
+      UNICC's public Open Source Week account and Open Source page state that
+      sustainable digital transformation depends on reusable components, open
+      standards and open-source building blocks, and that open source reduces
+      duplication of effort while enabling shared digital capabilities. UNICC's
+      OSPO/Open Source Policy and open-source-powered platforms (including UN
+      Digital ID and UNIQCloud) provide clear Action 61/62 evidence for reuse
+      over parallel entity builds.
+    evidence_sources:
+      - data/secondary-sources/2026-07-27-scan.yaml
+    confidence: high
+
+  - id: sig-2026-07-27-020
+    topic: eluna_gtext_shared_language_stack_alignment
+    summary: >-
+      DGACM's public gText/eLUNa materials describe a uniform shared language-
+      tool suite already used across conference-servicing duty stations,
+      regional commissions and other UN entities, combining translation memory,
+      UNTERM and machine translation. This is clear duplication/interoperability
+      evidence that Action 62 TAP AI translation and conferencing toolboxes
+      should align with existing shared language infrastructure rather than
+      create parallel stacks.
+    evidence_sources:
+      - data/secondary-sources/2026-07-27-scan.yaml
     confidence: high
