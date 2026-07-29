@@ -1,0 +1,325 @@
+meta:
+  scan_date: 2026-07-29
+  automation: fetch-public-feeds
+  disclaimer: DRAFT — public posts and press releases only
+  feeds_checked: 12
+  feeds_ok: 5
+  items_scanned: 40
+  wp15_signals: 13
+  high_priority: 8
+feed_results:
+  - feed_id: un-news-all
+    feed_name: UN News (all topics)
+    platform: news
+    relevance: both
+    url: https://news.un.org/feed/subscribe/en/news/all/rss.xml
+    status: 200
+    items_scanned: 8
+    signals_found: 1
+  - feed_id: un-global-pulse
+    feed_name: UN Global Pulse
+    platform: news
+    relevance: action_62
+    url: https://www.unglobalpulse.org/feed/
+    status: 200
+    items_scanned: 8
+    signals_found: 1
+  - agency_id: un-secretariat
+    agency_name: United Nations Secretariat
+    platform: youtube
+    relevance: both
+    url: https://www.youtube.com/feeds/videos.xml?user=UnitedNations
+    status: 500
+    error: HTTP 500
+    signals_found: 0
+  - agency_id: unicc
+    agency_name: UN International Computing Centre
+    platform: news
+    relevance: action_61
+    url: https://www.unicc.org/feed/
+    status: 200
+    items_scanned: 8
+    signals_found: 8
+  - agency_id: unicef
+    agency_name: UNICEF
+    platform: youtube
+    relevance: both
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UC-PhoMIVWsstY-VVtUIe-Og
+    status: 404
+    error: HTTP 404
+    signals_found: 0
+  - agency_id: who
+    agency_name: World Health Organization
+    platform: news
+    relevance: both
+    url: https://www.who.int/rss-feeds/news-english.xml
+    status: 200
+    items_scanned: 8
+    signals_found: 3
+  - agency_id: who
+    agency_name: World Health Organization
+    platform: youtube
+    relevance: both
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCT7a_fVlSrjOs9jyvtH-uhA
+    status: 404
+    error: HTTP 404
+    signals_found: 0
+  - agency_id: unhcr
+    agency_name: UNHCR
+    platform: youtube
+    relevance: both
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCEsqtq4czNXTQdtlf5qKlYA
+    status: 404
+    error: HTTP 404
+    signals_found: 0
+  - agency_id: undp
+    agency_name: UNDP
+    platform: youtube
+    relevance: both
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCkt7CZkWK4B2hPDyaKquX2w
+    status: 404
+    error: HTTP 404
+    signals_found: 0
+  - agency_id: un-women
+    agency_name: UN Women
+    platform: youtube
+    relevance: both
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCVuYWigp4VwOsJhrcfYDlXw
+    status: 404
+    error: HTTP 404
+    signals_found: 0
+  - agency_id: unesco
+    agency_name: UNESCO
+    platform: youtube
+    relevance: action_62
+    url: https://www.youtube.com/feeds/videos.xml?user=UNESCO
+    status: 200
+    items_scanned: 8
+    signals_found: 0
+  - agency_id: fao
+    agency_name: FAO
+    platform: youtube
+    relevance: both
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCM93UMoQKlj_8wTACRvl1iQ
+    status: 404
+    error: HTTP 404
+    signals_found: 0
+signals:
+  - agency_id: un-news-all
+    agency_name: UN News (all topics)
+    platform: news
+    title: Climate alarm ‘blaring from every direction’
+    url: https://news.un.org/feed/view/en/story/2026/07/1168042
+    published: Tue, 28 Jul 2026 12:00:00 +0000
+    matched_keywords:
+      - ict
+    keyword_tiers:
+      - general_low
+    priority: low
+    relevance: both
+    summary: Climate-driven disasters are reaching “nightmare proportions” due to
+      humanity’s “addiction” to fossil fuels, a top UN official warned on
+      Tuesday.
+    wp15_signal: true
+  - agency_id: un-global-pulse
+    agency_name: UN Global Pulse
+    platform: news
+    title: "Transforming Development: AI, Innovation &#038; Partnerships for the
+      Sustainable Development Goals (SDGs)"
+    url: https://www.unglobalpulse.org/transforming-development-ai-innovation-partnerships-for-the-sustainable-development-goals-sdgs/
+    published: Thu, 11 Sep 2025 13:58:20 +0000
+    matched_keywords:
+      - innovation
+    keyword_tiers:
+      - both_medium
+    priority: medium
+    relevance: both
+    summary: "Transforming Development: AI, Innovation &#038; Partnerships for the
+      Sustainable Development Goals (SDGs)"
+    wp15_signal: true
+  - agency_id: unicc
+    agency_name: UN International Computing Centre
+    platform: news
+    title: UNICC Supports New Collaboration Platform for the IFI Network
+    url: https://www.unicc.org/news/2026/07/28/unicc-supports-new-collaboration-platform-for-the-ifi-network/
+    published: Tue, 28 Jul 2026 10:05:02 +0000
+    matched_keywords:
+      - unicc
+      - platform
+    keyword_tiers:
+      - action_61_high
+      - general_low
+    priority: high
+    relevance: action_61
+    summary: The post UNICC Supports New Collaboration Platform for the IFI Network
+      appeared first on UNICC . ]]>
+    wp15_signal: true
+  - agency_id: unicc
+    agency_name: UN International Computing Centre
+    platform: news
+    title: UNICC and EPFL Lab Advance Responsible AI Through Joint Evaluation of LLM
+      Safety
+    url: https://www.unicc.org/news/2026/07/20/unicc-and-epfl-advance-responsible-ai-through-joint-evaluation-of-llm-safety/
+    published: Mon, 20 Jul 2026 07:41:59 +0000
+    matched_keywords:
+      - unicc
+      - ai
+    keyword_tiers:
+      - action_61_high
+      - both_medium
+    priority: high
+    relevance: action_61
+    summary: The post UNICC and EPFL Lab Advance Responsible AI Through Joint
+      Evaluation of LLM Safety appeared first on UNICC . ]]>
+    wp15_signal: true
+  - agency_id: unicc
+    agency_name: UN International Computing Centre
+    platform: news
+    title: "Digital Foundations for the AI Era: UNICC at Leading Global Events"
+    url: https://www.unicc.org/news/2026/07/13/digital-foundations-for-the-ai-era-unicc-at-leading-global-events/
+    published: Mon, 13 Jul 2026 13:40:09 +0000
+    matched_keywords:
+      - unicc
+      - ai
+      - digital
+    keyword_tiers:
+      - action_61_high
+      - both_medium
+      - general_low
+    priority: high
+    relevance: action_61
+    summary: "The post Digital Foundations for the AI Era: UNICC at Leading Global
+      Events appeared first on UNICC . ]]>"
+    wp15_signal: true
+  - agency_id: unicc
+    agency_name: UN International Computing Centre
+    platform: news
+    title: Safety Evaluation of an Institutional LLM-RAG Deployment
+    url: https://www.unicc.org/wp-content/uploads/2026/07/Safety-Evaluation-of-an-Institutional-LLM-RAG-Deployment-3.pdf#new_tab
+    published: Tue, 07 Jul 2026 14:47:54 +0000
+    matched_keywords:
+      - unicc
+    keyword_tiers:
+      - action_61_high
+    priority: high
+    relevance: action_61
+    summary: The post Safety Evaluation of an Institutional LLM-RAG Deployment
+      appeared first on UNICC . ]]>
+    wp15_signal: true
+  - agency_id: unicc
+    agency_name: UN International Computing Centre
+    platform: news
+    title: UNICC Contributes to UN Open Source Week 2026
+    url: https://www.unicc.org/news/2026/06/29/unicc-at-ospos2026/
+    published: Mon, 29 Jun 2026 11:47:14 +0000
+    matched_keywords:
+      - unicc
+    keyword_tiers:
+      - action_61_high
+    priority: high
+    relevance: action_61
+    summary: The post UNICC Contributes to UN Open Source Week 2026 appeared first
+      on UNICC . ]]>
+    wp15_signal: true
+  - agency_id: unicc
+    agency_name: UN International Computing Centre
+    platform: news
+    title: UNICC Hosts AI-Driven Crisis Simulation During Geneva Cyber Week
+    url: https://www.unicc.org/news/2026/05/15/unicc-hosts-ai-driven-crisis-simulation-during-geneva-cyber-week/
+    published: Fri, 15 May 2026 11:04:33 +0000
+    matched_keywords:
+      - unicc
+    keyword_tiers:
+      - action_61_high
+    priority: high
+    relevance: action_61
+    summary: The post UNICC Hosts AI-Driven Crisis Simulation During Geneva Cyber
+      Week appeared first on UNICC . ]]>
+    wp15_signal: true
+  - agency_id: unicc
+    agency_name: UN International Computing Centre
+    platform: news
+    title: UNICC Biennial Report 2024-2025
+    url: https://www.unicc.org/wp-content/uploads/2026/05/UNICC-2024-2025-Biennial-Report-1.pdf#new_tab
+    published: Wed, 13 May 2026 19:20:39 +0000
+    matched_keywords:
+      - unicc
+    keyword_tiers:
+      - action_61_high
+    priority: high
+    relevance: action_61
+    summary: The post UNICC Biennial Report 2024-2025 appeared first on UNICC . ]]>
+    wp15_signal: true
+  - agency_id: unicc
+    agency_name: UN International Computing Centre
+    platform: news
+    title: UN Virtual Worlds Day Calls for AI and Emerging Tech to Support Better
+      City and Community Life
+    url: https://www.unicc.org/news/2026/05/13/un-virtual-worlds-day-calls-for-ai-and-emerging-tech-to-support-better-city-and-community-life/
+    published: Wed, 13 May 2026 13:25:13 +0000
+    matched_keywords:
+      - unicc
+      - ai
+    keyword_tiers:
+      - action_61_high
+      - both_medium
+    priority: high
+    relevance: action_61
+    summary: The post UN Virtual Worlds Day Calls for AI and Emerging Tech to
+      Support Better City and Community Life appeared first on UNICC . ]]>
+    wp15_signal: true
+  - agency_id: who
+    agency_name: World Health Organization
+    platform: news
+    title: "WHO: Integration, innovation and community leadership key to ending HIV,
+      hepatitis and STIs"
+    url: https://www.who.int/news/item/27-07-2026-who--integration--innovation-and-community-leadership-key-to-ending-hiv--hepatitis-and-stis
+    published: Mon, 27 Jul 2026 15:45:12 Z
+    matched_keywords:
+      - innovation
+    keyword_tiers:
+      - both_medium
+    priority: medium
+    relevance: both
+    summary: The World Health Organization (WHO) today launched a new report
+      assessing progress in implementing the Global Health Sector Strategies
+      (GHSS) on HIV, viral hepatitis and sexually transmitted infections (STIs)
+      for 2022–2030. Released during the 26th International AIDS Conference (
+    wp15_signal: true
+  - agency_id: who
+    agency_name: World Health Organization
+    platform: news
+    title: "New WHO guidelines: up to 45% of dementia risk could be prevented or
+      delayed"
+    url: https://www.who.int/news/item/15-07-2026-new-who-guidelines--up-to-45--of-dementia-risk-could-be-prevented-or-delayed
+    published: Wed, 15 Jul 2026 12:15:58 Z
+    matched_keywords:
+      - innovation
+    keyword_tiers:
+      - both_medium
+    priority: medium
+    relevance: both
+    summary: <p>The World Health Organization (WHO) today released <a
+      href="https://www.who.int/publications/i/item/9789240123557">updated
+      guidelines on reducing the risk of cognitive decline and dementia</a>,
+      providing countries with evidence-based recommendations to help prevent or
+      delay th
+    wp15_signal: true
+  - agency_id: who
+    agency_name: World Health Organization
+    platform: news
+    title: Global childhood immunization coverage inches forward despite conflict
+      and hesitancy – UNICEF, WHO
+    url: https://www.who.int/news/item/15-07-2026-global-childhood-immunization-coverage-inches-forward-despite-conflict-and-hesitancy---unicef--who
+    published: Wed, 15 Jul 2026 00:01:54 Z
+    matched_keywords:
+      - ict
+    keyword_tiers:
+      - general_low
+    priority: low
+    relevance: both
+    summary: "<p>In 2025, 90% of infants globally &ndash; or nearly 116 million
+      &ndash; received at least one dose of a diphtheria, tetanus and pertussis
+      (DTP) vaccine, and 85% &ndash; or 110 million &ndash; completed the full
+      three-dose series, according to the annual WHO-UNICEF Estimates of "
+    wp15_signal: true

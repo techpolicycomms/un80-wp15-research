@@ -1,0 +1,207 @@
+meta:
+  scan_date: "2026-07-29"
+  automation: cursor-weekly-social-monitor
+  disclaimer: DRAFT - public official posts and pages only; not agreed UN position
+  platforms: [news, youtube, x, facebook]
+  signal_counts:
+    total_reviewed_signals: 19
+    rss_feed_signals: 13
+    youtube_signals: 0
+    x_signals: 6
+    facebook_signals: 0
+    high_priority_raw_hits: 14
+    material_new_signals: 8
+    material_existing_signals_cross_checked: 3
+    likely_false_positive_or_non_material: 5
+  source_files:
+    feeds: data/social-monitor/2026-07-29-feeds.yaml
+    registry: data/un-agencies-social.yaml
+    rollup: data/social-signals.yaml
+  agent_review_note: >-
+    Ran npm run fetch:youtube, which delegates to the public RSS monitor and
+    wrote data/social-monitor/2026-07-29-feeds.yaml. Five of 12 feeds responded
+    (UN News, UN Global Pulse, UNICC news, WHO news, UNESCO YouTube); six
+    YouTube endpoints returned HTTP 404 and UN Secretariat YouTube returned
+    HTTP 500. X review used low-volume public profile and status fetches for
+    official registry handles plus keyword checks; this run successfully
+    retrieved og:description text for @unicc_ict, @UN_OICT, and @ITU status
+    URLs. @UNDigitalEmerg returned HTTP 404 (handle not found). Facebook review
+    used public page fetches and targeted search for OICT, ITU, UN, UNICC,
+    UNESCO, WHO, UNICEF, UNHCR, UNDP, and UN Women; page HTML exposed only
+    sparse metadata/login-wall content with no new indexable official post URLs
+    confirmed this run. UNICC registry X/Facebook handles were corrected to
+    @unicc_ict and facebook.com/unicc.ict (verified from unicc.org). No private
+    data, authenticated sessions, platform APIs, or high-volume scraping were
+    used.
+
+signals:
+  - platform: news
+    agency: UN News (all topics)
+    title: Climate alarm ‘blaring from every direction’
+    url: https://news.un.org/feed/view/en/story/2026/07/1168042
+    matched_keywords: [ict]
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is not a WP15 ICT signal; "ict" matches as a substring inside "addiction".
+
+  - platform: news
+    agency: UN Global Pulse
+    title: "Transforming Development: AI, Innovation & Partnerships for the Sustainable Development Goals (SDGs)"
+    url: https://www.unglobalpulse.org/transforming-development-ai-innovation-partnerships-for-the-sustainable-development-goals-sdgs/
+    matched_keywords: [innovation]
+    priority: medium
+    relevance: action_62
+    summary: Carry-forward official signal on AI, innovation, and partnerships for SDG delivery; Action 62 accelerator background.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UNICC Supports New Collaboration Platform for the IFI Network
+    url: https://www.unicc.org/news/2026/07/28/unicc-supports-new-collaboration-platform-for-the-ifi-network/
+    matched_keywords: [unicc, cloud, shared services, open source]
+    priority: high
+    relevance: action_61
+    summary: New UNICC article — IFI Network collaboration platform migrated to UNICC managed cloud with security assessment and ongoing managed support; concrete shared-services delivery.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UNICC and EPFL Lab Advance Responsible AI Through Joint Evaluation of LLM Safety
+    url: https://www.unicc.org/news/2026/07/20/unicc-and-epfl-advance-responsible-ai-through-joint-evaluation-of-llm-safety/
+    matched_keywords: [unicc, artificial intelligence, innovation]
+    priority: high
+    relevance: both
+    summary: New UNICC–EPFL white paper on institutional LLM-RAG safety evaluation after AI for Good 2026; shared digital foundations plus responsible-AI assurance.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: "Digital Foundations for the AI Era: UNICC at Leading Global Events"
+    url: https://www.unicc.org/news/2026/07/13/digital-foundations-for-the-ai-era-unicc-at-leading-global-events/
+    matched_keywords: [unicc, artificial intelligence, digital transformation, interoperability]
+    priority: high
+    relevance: both
+    summary: UNICC frames secure, governed, shared AI infrastructure as prerequisite for scaling AI across organizations; links to UN80, UN 2.0, and Global Digital Compact.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: Safety Evaluation of an Institutional LLM-RAG Deployment
+    url: https://www.unicc.org/wp-content/uploads/2026/07/Safety-Evaluation-of-an-Institutional-LLM-RAG-Deployment-3.pdf#new_tab
+    matched_keywords: [unicc, artificial intelligence]
+    priority: high
+    relevance: both
+    summary: Primary white paper PDF for the UNICC–EPFL four-layer institutional LLM-RAG safety audit.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UNICC Contributes to UN Open Source Week 2026
+    url: https://www.unicc.org/news/2026/06/29/unicc-at-ospos2026/
+    matched_keywords: [unicc, artificial intelligence, innovation]
+    priority: high
+    relevance: both
+    summary: Carry-forward open-source / reusable-tools signal from UN Open Source Week 2026; added because absent from main-branch rollup.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UNICC Hosts AI-Driven Crisis Simulation During Geneva Cyber Week
+    url: https://www.unicc.org/news/2026/05/15/unicc-hosts-ai-driven-crisis-simulation-during-geneva-cyber-week/
+    matched_keywords: [unicc, artificial intelligence, cybersecurity]
+    priority: high
+    relevance: action_61
+    summary: Carry-forward shared cybersecurity-capacity signal supporting Action 61 common ICT backbone analysis.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UNICC Biennial Report 2024-2025
+    url: https://www.unicc.org/wp-content/uploads/2026/05/UNICC-2024-2025-Biennial-Report-1.pdf#new_tab
+    matched_keywords: [unicc, shared services]
+    priority: high
+    relevance: action_61
+    summary: Carry-forward primary UNICC source for shared ICT service scale and institutional role.
+
+  - platform: news
+    agency: UN International Computing Centre
+    title: UN Virtual Worlds Day Calls for AI and Emerging Tech to Support Better City and Community Life
+    url: https://www.unicc.org/news/2026/05/13/un-virtual-worlds-day-calls-for-ai-and-emerging-tech-to-support-better-city-and-community-life/
+    matched_keywords: [unicc, artificial intelligence]
+    priority: high
+    relevance: both
+    summary: Carry-forward emerging-technology item linking UNICC capacity with Action 62 innovation themes.
+
+  - platform: news
+    agency: World Health Organization
+    title: "WHO: Integration, innovation and community leadership key to ending HIV, hepatitis and STIs"
+    url: https://www.who.int/news/item/27-07-2026-who--integration--innovation-and-community-leadership-key-to-ending-hiv--hepatitis-and-stis
+    matched_keywords: [innovation]
+    priority: low
+    relevance: background_low
+    summary: Health-sector innovation language; not material Action 61/62 ICT consolidation or TAP evidence.
+
+  - platform: news
+    agency: World Health Organization
+    title: "New WHO guidelines: up to 45% of dementia risk could be prevented or delayed"
+    url: https://www.who.int/news/item/15-07-2026-new-who-guidelines--up-to-45--of-dementia-risk-could-be-prevented-or-delayed
+    matched_keywords: [innovation]
+    priority: low
+    relevance: background_low
+    summary: Clinical guidelines with incidental "innovation" keyword; not material WP15 evidence.
+
+  - platform: news
+    agency: World Health Organization
+    title: Global childhood immunization coverage inches forward despite conflict and hesitancy – UNICEF, WHO
+    url: https://www.who.int/news/item/15-07-2026-global-childhood-immunization-coverage-inches-forward-despite-conflict-and-hesitancy---unicef--who
+    matched_keywords: [ict]
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is not a WP15 ICT signal; "ict" matches inside "conflict".
+
+  - platform: x
+    agency: UN International Computing Centre
+    title: UNICC supports IFI Network collaboration platform migration and modernization
+    url: https://x.com/unicc_ict/status/2082054845276549613
+    matched_keywords: [unicc, shared services, cloud]
+    priority: high
+    relevance: action_61
+    summary: Official @unicc_ict post echoing the IFI Network platform migration/modernization announcement.
+
+  - platform: x
+    agency: UN International Computing Centre
+    title: UNICC and EPFL white paper on institutional LLM safety evaluation
+    url: https://x.com/unicc_ict/status/2079115860761821449
+    matched_keywords: [unicc, artificial intelligence]
+    priority: high
+    relevance: both
+    summary: Official @unicc_ict post promoting the EPFL joint LLM safety evaluation white paper.
+
+  - platform: x
+    agency: UN International Computing Centre
+    title: UNICC operates 80+ open-source solutions at scale
+    url: https://x.com/unicc_ict/status/2077695155574886637
+    matched_keywords: [unicc, open source, shared services]
+    priority: high
+    relevance: both
+    summary: Official @unicc_ict post on 80+ open-source solutions enabling reuse and reducing duplication.
+
+  - platform: x
+    agency: UN International Computing Centre
+    title: UN Digital ID BSAFE feature for verified training certificates
+    url: https://x.com/unicc_ict/status/2077377685773258801
+    matched_keywords: [unicc, digital identity, digital id]
+    priority: high
+    relevance: action_62
+    summary: Official @unicc_ict post on #UNDigitalID BSAFE for storing and sharing verified training certificates across the UN system.
+
+  - platform: x
+    agency: UN Office of Information and Communications Technology
+    title: FireForm certified as a Digital Public Good
+    url: https://x.com/UN_OICT/status/2077125034489921947
+    matched_keywords: [digital public good, artificial intelligence, innovation]
+    priority: high
+    relevance: both
+    summary: Official @UN_OICT post — Reboot the Earth FireForm project certified as a Digital Public Good.
+
+  - platform: x
+    agency: UN Office of Information and Communications Technology
+    title: UN Global Dialogue on AI Governance — inclusive multilateral cooperation
+    url: https://x.com/UN_OICT/status/2077837678314213680
+    matched_keywords: [artificial intelligence, innovation]
+    priority: medium
+    relevance: action_62
+    summary: Official @UN_OICT post from the Global Dialogue on AI Governance calling for inclusive multilateral cooperation.
