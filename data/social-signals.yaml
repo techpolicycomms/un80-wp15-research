@@ -1,7 +1,7 @@
 meta:
-  last_updated: 2026-06-24
+  last_updated: 2026-07-29
   disclaimer: Public official posts only — DRAFT
-  total_signals: 30
+  total_signals: 45
 signals:
   - id: soc-2026-05-22-001
     date: 2026-05-22
@@ -382,9 +382,9 @@ signals:
     priority: high
     relevance: both
     summary: Official OICT Facebook post describes a Gartner Research Board UN
-      Partner Day focused on AI readiness, ICT governance, digital transformation,
-      process prioritization, scalable AI solutions, and coordinated UN ICT
-      governance.
+      Partner Day focused on AI readiness, ICT governance, digital
+      transformation, process prioritization, scalable AI solutions, and
+      coordinated UN ICT governance.
   - id: soc-2026-06-24-029
     date: 2026-06-24
     platform: facebook
@@ -400,8 +400,8 @@ signals:
     relevance: both
     summary: Official OICT Facebook post points to UN Open Source Week 2026,
       co-organized by ODET and OICT, with public materials on open source,
-      digital public infrastructure, AI, OSPOs, digital cooperation, and reusable
-      tools.
+      digital public infrastructure, AI, OSPOs, digital cooperation, and
+      reusable tools.
   - id: soc-2026-06-24-030
     date: 2026-06-24
     platform: facebook
@@ -414,6 +414,219 @@ signals:
       - Global Digital Compact
     priority: medium
     relevance: action_62
-    summary: Official ITU Facebook video promotes the 6-7 July Global Dialogue on
-      AI Governance in Geneva and links it to international cooperation and the
+    summary: Official ITU Facebook video promotes the 6-7 July Global Dialogue on AI
+      Governance in Geneva and links it to international cooperation and the
       Global Digital Compact.
+  - id: soc-2026-07-29-031
+    date: 2026-07-29
+    platform: news
+    agency: UN News (all topics)
+    title: Climate alarm ‘blaring from every direction’
+    url: https://news.un.org/feed/view/en/story/2026/07/1168042
+    matched_keywords:
+      - ict
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is not a WP15 ICT signal; "ict" matches as a substring
+      inside "addiction" in a climate/fossil-fuels story.
+  - id: soc-2026-07-29-032
+    date: 2026-07-29
+    platform: news
+    agency: UN International Computing Centre
+    title: UNICC Supports New Collaboration Platform for the IFI Network
+    url: https://www.unicc.org/news/2026/07/28/unicc-supports-new-collaboration-platform-for-the-ifi-network/
+    matched_keywords:
+      - unicc
+      - cloud
+      - shared services
+      - open source
+    priority: high
+    relevance: action_61
+    summary: UNICC migrated and modernized the IFI Network collaboration platform onto
+      managed cloud infrastructure with security assessment and ongoing managed
+      support — a concrete shared-services delivery signal for Action 61.
+  - id: soc-2026-07-29-033
+    date: 2026-07-29
+    platform: news
+    agency: UN International Computing Centre
+    title: UNICC and EPFL Lab Advance Responsible AI Through Joint Evaluation of LLM
+      Safety
+    url: https://www.unicc.org/news/2026/07/20/unicc-and-epfl-advance-responsible-ai-through-joint-evaluation-of-llm-safety/
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+      - innovation
+    priority: high
+    relevance: both
+    summary: UNICC and EPFL publish a practical institutional LLM-RAG safety evaluation
+      framework after AI for Good 2026 — shared digital foundations and
+      responsible-AI assurance relevant to Actions 61 and 62.
+  - id: soc-2026-07-29-034
+    date: 2026-07-29
+    platform: news
+    agency: UN International Computing Centre
+    title: "Digital Foundations for the AI Era: UNICC at Leading Global Events"
+    url: https://www.unicc.org/news/2026/07/13/digital-foundations-for-the-ai-era-unicc-at-leading-global-events/
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+      - digital transformation
+      - interoperability
+    priority: high
+    relevance: both
+    summary: UNICC frames secure, governed, shared AI infrastructure as a prerequisite
+      for scaling AI across organizations, linking implementation capacity to
+      UN80, UN 2.0, and the Global Digital Compact.
+  - id: soc-2026-07-29-035
+    date: 2026-07-29
+    platform: news
+    agency: UN International Computing Centre
+    title: Safety Evaluation of an Institutional LLM-RAG Deployment
+    url: https://www.unicc.org/wp-content/uploads/2026/07/Safety-Evaluation-of-an-Institutional-LLM-RAG-Deployment-3.pdf#new_tab
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+    priority: high
+    relevance: both
+    summary: Primary white paper for the UNICC–EPFL four-layer institutional LLM-RAG
+      safety audit; reusable assurance method for common AI services.
+  - id: soc-2026-07-29-036
+    date: 2026-07-29
+    platform: news
+    agency: UN International Computing Centre
+    title: UNICC Contributes to UN Open Source Week 2026
+    url: https://www.unicc.org/news/2026/06/29/unicc-at-ospos2026/
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+      - innovation
+    priority: high
+    relevance: both
+    summary: Carry-forward signal linking UNICC to open-source programme-office
+      practice, AI, and reusable system tools from UN Open Source Week 2026.
+  - id: soc-2026-07-29-037
+    date: 2026-07-29
+    platform: news
+    agency: World Health Organization
+    title: "WHO: Integration, innovation and community leadership key to ending HIV,
+      hepatitis and STIs"
+    url: https://www.who.int/news/item/27-07-2026-who--integration--innovation-and-community-leadership-key-to-ending-hiv--hepatitis-and-stis
+    matched_keywords:
+      - innovation
+    priority: low
+    relevance: background_low
+    summary: Health-sector innovation language in an HIV/hepatitis/STI progress report;
+      not treated as material Action 61/62 ICT consolidation or TAP evidence.
+  - id: soc-2026-07-29-038
+    date: 2026-07-29
+    platform: news
+    agency: World Health Organization
+    title: "New WHO guidelines: up to 45% of dementia risk could be prevented or
+      delayed"
+    url: https://www.who.int/news/item/15-07-2026-new-who-guidelines--up-to-45--of-dementia-risk-could-be-prevented-or-delayed
+    matched_keywords:
+      - innovation
+    priority: low
+    relevance: background_low
+    summary: Clinical dementia-risk guidelines with incidental "innovation" keyword;
+      not treated as material WP15 ICT consolidation or TAP evidence.
+  - id: soc-2026-07-29-039
+    date: 2026-07-29
+    platform: news
+    agency: World Health Organization
+    title: Global childhood immunization coverage inches forward despite conflict
+      and hesitancy – UNICEF, WHO
+    url: https://www.who.int/news/item/15-07-2026-global-childhood-immunization-coverage-inches-forward-despite-conflict-and-hesitancy---unicef--who
+    matched_keywords:
+      - ict
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is not a WP15 ICT signal; "ict" matches as a substring
+      inside "conflict" in an immunization coverage story.
+
+  - id: soc-2026-07-29-040
+    date: 2026-07-29
+    platform: x
+    agency: UN International Computing Centre
+    title: UNICC supports IFI Network collaboration platform migration and modernization
+    url: https://x.com/unicc_ict/status/2082054845276549613
+    matched_keywords:
+      - unicc
+      - shared services
+      - cloud
+    priority: high
+    relevance: action_61
+    summary: Official UNICC X post announcing support for the IFI Planning, Budgeting,
+      and Performance Management Network collaboration platform migration and
+      modernization — public social echo of the Action 61 shared-services news item.
+  - id: soc-2026-07-29-041
+    date: 2026-07-29
+    platform: x
+    agency: UN International Computing Centre
+    title: UNICC and EPFL white paper on institutional LLM safety evaluation
+    url: https://x.com/unicc_ict/status/2079115860761821449
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+    priority: high
+    relevance: both
+    summary: Official UNICC X post promoting the post–AI for Good white paper with EPFL
+      on evaluating LLM safety and reliability in institutional settings.
+  - id: soc-2026-07-29-042
+    date: 2026-07-29
+    platform: x
+    agency: UN International Computing Centre
+    title: UNICC operates 80+ open-source solutions at scale
+    url: https://x.com/unicc_ict/status/2077695155574886637
+    matched_keywords:
+      - unicc
+      - open source
+      - shared services
+    priority: high
+    relevance: both
+    summary: Official UNICC X post states UNICC operates more than 80 open-source
+      solutions at scale to enable reuse, collaboration, and scaling instead of
+      rebuild/duplication — core Action 61 consolidation narrative.
+  - id: soc-2026-07-29-043
+    date: 2026-07-29
+    platform: x
+    agency: UN International Computing Centre
+    title: UN Digital ID BSAFE feature for verified training certificates
+    url: https://x.com/unicc_ict/status/2077377685773258801
+    matched_keywords:
+      - unicc
+      - digital identity
+      - digital id
+    priority: high
+    relevance: action_62
+    summary: Official UNICC X post on a new #UNDigitalID BSAFE feature letting UN
+      system staff store verified training certificates and share them instantly —
+      direct digital-identity signal for Action 62 / TAP monitoring.
+  - id: soc-2026-07-29-044
+    date: 2026-07-29
+    platform: x
+    agency: UN Office of Information and Communications Technology
+    title: FireForm certified as a Digital Public Good
+    url: https://x.com/UN_OICT/status/2077125034489921947
+    matched_keywords:
+      - digital public good
+      - artificial intelligence
+      - innovation
+    priority: high
+    relevance: both
+    summary: Official OICT X post celebrates FireForm, a Reboot the Earth hackathon
+      winner, as a certified Digital Public Good — TAP-style pathway from challenge
+      to reusable product.
+  - id: soc-2026-07-29-045
+    date: 2026-07-29
+    platform: x
+    agency: UN Office of Information and Communications Technology
+    title: UN Global Dialogue on AI Governance — inclusive multilateral cooperation
+    url: https://x.com/UN_OICT/status/2077837678314213680
+    matched_keywords:
+      - artificial intelligence
+      - innovation
+    priority: medium
+    relevance: action_62
+    summary: Official OICT X post from the UN Global Dialogue on AI Governance calling
+      for inclusive multilateral cooperation so AI is safe, equitable, and beneficial.
