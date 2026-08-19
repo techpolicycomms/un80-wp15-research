@@ -1,7 +1,7 @@
 meta:
-  last_updated: 2026-06-24
+  last_updated: 2026-08-19
   disclaimer: Public official posts only — DRAFT
-  total_signals: 30
+  total_signals: 55
 signals:
   - id: soc-2026-05-22-001
     date: 2026-05-22
@@ -382,9 +382,9 @@ signals:
     priority: high
     relevance: both
     summary: Official OICT Facebook post describes a Gartner Research Board UN
-      Partner Day focused on AI readiness, ICT governance, digital transformation,
-      process prioritization, scalable AI solutions, and coordinated UN ICT
-      governance.
+      Partner Day focused on AI readiness, ICT governance, digital
+      transformation, process prioritization, scalable AI solutions, and
+      coordinated UN ICT governance.
   - id: soc-2026-06-24-029
     date: 2026-06-24
     platform: facebook
@@ -400,8 +400,8 @@ signals:
     relevance: both
     summary: Official OICT Facebook post points to UN Open Source Week 2026,
       co-organized by ODET and OICT, with public materials on open source,
-      digital public infrastructure, AI, OSPOs, digital cooperation, and reusable
-      tools.
+      digital public infrastructure, AI, OSPOs, digital cooperation, and
+      reusable tools.
   - id: soc-2026-06-24-030
     date: 2026-06-24
     platform: facebook
@@ -414,6 +414,352 @@ signals:
       - Global Digital Compact
     priority: medium
     relevance: action_62
-    summary: Official ITU Facebook video promotes the 6-7 July Global Dialogue on
-      AI Governance in Geneva and links it to international cooperation and the
+    summary: Official ITU Facebook video promotes the 6-7 July Global Dialogue on AI
+      Governance in Geneva and links it to international cooperation and the
       Global Digital Compact.
+  - id: soc-2026-08-19-031
+    date: 2026-08-19
+    platform: news
+    agency: UN News (all topics)
+    title: "Lebanon: 860,000 displaced people have returned home, but humanitarian
+      crisis remains ‘immense’"
+    url: https://news.un.org/feed/view/en/story/2026/08/1168163
+    matched_keywords:
+      - ict
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is not a WP15 ICT signal; "ict" matches as a substring
+      inside "conflict".
+  - id: soc-2026-08-19-032
+    date: 2026-08-19
+    platform: news
+    agency: UN International Computing Centre
+    title: UNICC Supports New Collaboration Platform for the IFI Network
+    url: https://www.unicc.org/news/2026/07/28/unicc-supports-new-collaboration-platform-for-the-ifi-network/
+    matched_keywords:
+      - unicc
+      - cloud
+      - shared services
+      - cybersecurity
+    priority: high
+    relevance: action_61
+    summary: Official UNICC news describes migration of an IFI knowledge-sharing
+      platform onto UNICC managed cloud, with security testing and ongoing
+      managed support — a concrete Action 61 shared-services example.
+  - id: soc-2026-08-19-033
+    date: 2026-08-19
+    platform: news
+    agency: UN International Computing Centre
+    title: UNICC and EPFL Lab Advance Responsible AI Through Joint Evaluation of LLM
+      Safety
+    url: https://www.unicc.org/news/2026/07/20/unicc-and-epfl-advance-responsible-ai-through-joint-evaluation-of-llm-safety/
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+      - innovation
+    priority: high
+    relevance: both
+    summary: Official UNICC-EPFL white paper on a four-layer safety audit of an
+      institutional LLM-RAG deployment, framed as reusable public-sector AI
+      assurance methodology.
+  - id: soc-2026-08-19-034
+    date: 2026-08-19
+    platform: news
+    agency: UN International Computing Centre
+    title: "Digital Foundations for the AI Era: UNICC at Leading Global Events"
+    url: https://www.unicc.org/news/2026/07/13/digital-foundations-for-the-ai-era-unicc-at-leading-global-events/
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+      - cybersecurity
+      - digital identity
+    priority: high
+    relevance: both
+    summary: Official UNICC recap of Global Dialogue on AI Governance, AI for Good,
+      and WSIS Forum 2026, positioning shared digital foundations, Foundational
+      AI Platforms, and UN Digital ID as the operational layer for secure AI
+      scale-out.
+  - id: soc-2026-08-19-035
+    date: 2026-08-19
+    platform: news
+    agency: UN International Computing Centre
+    title: Safety Evaluation of an Institutional LLM-RAG Deployment
+    url: https://www.unicc.org/wp-content/uploads/2026/07/Safety-Evaluation-of-an-Institutional-LLM-RAG-Deployment-3.pdf#new_tab
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+    priority: high
+    relevance: both
+    summary: Supporting PDF for the UNICC-EPFL institutional LLM-RAG safety
+      evaluation; companion source to the 20 July news item.
+  - id: soc-2026-08-19-036
+    date: 2026-08-19
+    platform: news
+    agency: UN International Computing Centre
+    title: UNICC Contributes to UN Open Source Week 2026
+    url: https://www.unicc.org/news/2026/06/29/unicc-at-ospos2026/
+    matched_keywords:
+      - unicc
+      - innovation
+      - digital public good
+    priority: high
+    relevance: both
+    summary: Official UNICC recap of Open Source Week 2026 covering DPI
+      sustainability, UNESCO Open Science Platform, UN Open Source Platform
+      hosting, and UNICC's OSPO and Open Source Policy.
+  - id: soc-2026-08-19-037
+    date: 2026-08-19
+    platform: news
+    agency: World Health Organization
+    title: Timor-Leste certified malaria-free by WHO
+    url: https://www.who.int/news/item/24-07-2025-timor-leste-certified-malaria-free-by-who
+    matched_keywords:
+      - ict
+    priority: low
+    relevance: false_positive
+    summary: RSS keyword hit is a health certification story, not a WP15 ICT
+      consolidation or TAP signal.
+  - id: soc-2026-08-19-038
+    date: 2026-08-19
+    platform: news
+    agency: World Health Organization
+    title: African Union and World Health Organization renew strategic partnership
+      to drive impact and strengthen health systems in Africa
+    url: https://www.who.int/news/item/24-05-2025-world-health-organization-and-african-union-renew-strategic-partnership-to-drive-impact-and-strengthen-health-systems-in-africa
+    matched_keywords:
+      - innovation
+      - digital
+      - ict
+    priority: low
+    relevance: background_low
+    summary: Official WHO-AU health-systems partnership; technology/innovation
+      language is health-sector rather than Action 61 ICT consolidation or
+      Action 62 TAP.
+  - id: soc-2026-08-19-039
+    date: 2026-08-19
+    platform: x
+    agency: UN International Computing Centre
+    title: UNICC supports IFI Network collaboration platform
+    url: https://x.com/unicc_ict/status/2085653519348936967
+    matched_keywords:
+      - unicc
+      - cloud
+      - shared services
+    priority: high
+    relevance: action_61
+    summary: Official @unicc_ict post amplifying the 28 July IFI Network platform
+      modernization hosted on UNICC managed cloud.
+  - id: soc-2026-08-19-040
+    date: 2026-08-19
+    platform: x
+    agency: UN International Computing Centre
+    title: Open source to share capabilities and reduce duplication
+    url: https://x.com/unicc_ict/status/2084987625396375969
+    matched_keywords:
+      - unicc
+      - shared services
+    priority: high
+    relevance: action_61
+    summary: Official @unicc_ict post frames open source as a way for the UN system
+      to share digital capabilities and reduce duplication of effort.
+  - id: soc-2026-08-19-041
+    date: 2026-08-19
+    platform: x
+    agency: UN International Computing Centre
+    title: UNIQCloud private cloud for UN system workloads
+    url: https://x.com/unicc_ict/status/2084623015485079743
+    matched_keywords:
+      - unicc
+      - cloud
+      - cybersecurity
+    priority: high
+    relevance: action_61
+    summary: Official @unicc_ict post promoting UNIQCloud as a UN-specific private
+      cloud combining security, flexibility, and transparency for system
+      workloads.
+  - id: soc-2026-08-19-042
+    date: 2026-08-19
+    platform: x
+    agency: UN International Computing Centre
+    title: UNICC-EPFL institutional AI safety evaluation
+    url: https://x.com/unicc_ict/status/2084240794953678887
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+    priority: high
+    relevance: both
+    summary: Official @unicc_ict post pointing to the UNICC-EPFL white paper on
+      evaluating AI systems in institutional environments beyond model
+      performance.
+  - id: soc-2026-08-19-043
+    date: 2026-08-19
+    platform: x
+    agency: UN International Computing Centre
+    title: "AI-Enabled Citiverse: Foundational Capabilities for Cities"
+    url: https://x.com/unicc_ict/status/2086811841288679798
+    matched_keywords:
+      - unicc
+      - artificial intelligence
+    priority: medium
+    relevance: both
+    summary: Official @unicc_ict post on a UNICC/City of Valencia publication under
+      the Global Initiative on AI and Virtual Worlds.
+  - id: soc-2026-08-19-044
+    date: 2026-08-19
+    platform: x
+    agency: UN International Computing Centre
+    title: UN Digital ID BSAFE feature for verified training certificates
+    url: https://x.com/unicc_ict/status/2077377685773258801
+    matched_keywords:
+      - digital identity
+      - digital id
+    priority: high
+    relevance: action_62
+    summary: Official @unicc_ict post on a UN Digital ID BSAFE feature that stores
+      verified security-training certificates for UN system staff.
+  - id: soc-2026-08-19-045
+    date: 2026-08-19
+    platform: x
+    agency: UN Office of Information and Communications Technology
+    title: FireForm certified as a Digital Public Good
+    url: https://x.com/UN_OICT/status/2077125034489921947
+    matched_keywords:
+      - digital public good
+      - innovation
+      - artificial intelligence
+    priority: high
+    relevance: action_62
+    summary: Official @UN_OICT post celebrating FireForm, a RebootTheEarth
+      hackathon winner, as a certified Digital Public Good.
+  - id: soc-2026-08-19-046
+    date: 2026-08-19
+    platform: x
+    agency: UN Office of Information and Communications Technology
+    title: UN Global Dialogue on AI Governance
+    url: https://x.com/UN_OICT/status/2077837678314213680
+    matched_keywords:
+      - artificial intelligence
+    priority: medium
+    relevance: action_62
+    summary: Official @UN_OICT post on the UN Global Dialogue on AI Governance
+      calling for inclusive multilateral cooperation so AI is safe, equitable,
+      and beneficial.
+  - id: soc-2026-08-19-047
+    date: 2026-08-19
+    platform: x
+    agency: UN Office of Information and Communications Technology
+    title: RebootTheEarth 2026 in Qatar for AI and open-source digital public goods
+    url: https://x.com/UN_OICT/status/2085395922293264454
+    matched_keywords:
+      - artificial intelligence
+      - innovation
+      - digital public good
+    priority: high
+    relevance: action_62
+    summary: Official @UN_OICT announcement that RebootTheEarth 2026 moves to Qatar
+      (23-26 Sept) to build AI and open-source solutions that can become digital
+      public goods.
+  - id: soc-2026-08-19-048
+    date: 2026-08-19
+    platform: x
+    agency: UN Office of Information and Communications Technology
+    title: Geospatial information as foundation of digital public infrastructure
+    url: https://x.com/UN_OICT/status/2085012755518505103
+    matched_keywords:
+      - digital public infrastructure
+      - interoperability
+    priority: medium
+    relevance: both
+    summary: Official @UN_OICT post from UNGGIM opening remarks — interoperable
+      location data as a foundation of effective DPI.
+  - id: soc-2026-08-19-049
+    date: 2026-08-19
+    platform: x
+    agency: UN Office of Information and Communications Technology
+    title: UN Global Principles for Information Integrity as AI reshapes information
+    url: https://x.com/UN_OICT/status/2089786192615092371
+    matched_keywords:
+      - artificial intelligence
+    priority: medium
+    relevance: action_62
+    summary: Official @UN_OICT post linking AI-driven information creation to the
+      UN Global Principles for Information Integrity.
+  - id: soc-2026-08-19-050
+    date: 2026-08-19
+    platform: x
+    agency: UN Office of Information and Communications Technology
+    title: Digital Solutions Lab experiments with AI
+    url: https://x.com/UN_OICT/status/2087962626298880004
+    matched_keywords:
+      - artificial intelligence
+      - innovation
+    priority: medium
+    relevance: action_62
+    summary: Official @UN_OICT WomenInTech feature on the UN Development
+      Coordination Office Digital Solutions Lab experimenting with AI-enabled
+      digital solutions.
+  - id: soc-2026-08-19-051
+    date: 2026-08-19
+    platform: x
+    agency: International Telecommunication Union
+    title: WTPF-26 sessions on green digital transformation
+    url: https://x.com/ITU/status/2089283507285627304
+    matched_keywords:
+      - digital transformation
+    priority: medium
+    relevance: both
+    summary: Official @ITU post promoting ITU WTPF-26 sessions on green digital
+      transformation and the role of digital technologies in climate action.
+  - id: soc-2026-08-19-052
+    date: 2026-08-19
+    platform: x
+    agency: International Telecommunication Union
+    title: Inclusive design, governance, and deployment of AI
+    url: https://x.com/ITU/status/2089668339098345933
+    matched_keywords:
+      - artificial intelligence
+    priority: medium
+    relevance: action_62
+    summary: Official @ITU post quoting the ITU Secretary-General on the need for
+      100% of humanity to be represented in designing, governing, and deploying
+      AI.
+  - id: soc-2026-08-19-053
+    date: 2026-08-19
+    platform: x
+    agency: UN Office for Digital and Emerging Technologies
+    title: Applications open for 2026-2027 DPI Safeguards Working Groups
+    url: https://x.com/ODET_UN/status/2088366761234092536
+    matched_keywords:
+      - digital public infrastructure
+    priority: high
+    relevance: action_62
+    summary: Official @ODET_UN call for the 2026-2027 DPI Safeguards Working Groups
+      to develop practical guidance for countries implementing digital public
+      infrastructure.
+  - id: soc-2026-08-19-054
+    date: 2026-08-19
+    platform: x
+    agency: UN Office for Digital and Emerging Technologies
+    title: Inclusion and capacity at the Global Dialogue on AI Governance
+    url: https://x.com/ODET_UN/status/2087935952522039759
+    matched_keywords:
+      - artificial intelligence
+    priority: medium
+    relevance: action_62
+    summary: Official @ODET_UN post from the Global Dialogue on AI Governance —
+      meaningful participation depends on capacity, evidence, and inclusion;
+      next session New York, 3-4 May 2027.
+  - id: soc-2026-08-19-055
+    date: 2026-08-19
+    platform: x
+    agency: UN Office for Digital and Emerging Technologies
+    title: Open call for Digital Cooperation Day 2026 speakers
+    url: https://x.com/ODET_UN/status/2087186682164445534
+    matched_keywords:
+      - artificial intelligence
+      - digital cooperation
+    priority: medium
+    relevance: action_62
+    summary: Official @ODET_UN open call for speakers and moderators for Digital
+      Cooperation Day 2026 (21 September, New York) on AI science, policy, and
+      capacity building.
