@@ -1,7 +1,7 @@
 # UN system public monitoring registry — social, news, and official channels
 # Scope: public posts and press releases only; WP15 Actions 61 & 62
 meta:
-  updated: "2026-05-22"
+  updated: "2026-08-19"
   version: 2
   disclaimer: Public secondary monitoring only — not agreed UN position
   platforms: [news, youtube, x, facebook, linkedin, instagram]
@@ -37,23 +37,28 @@ agencies:
     name: UN International Computing Centre
     tier: 1
     relevance: action_61
-    x_handle: UNICC
-    x_url: https://x.com/UNICC
-    facebook_url: https://www.facebook.com/UNICC.org
+    x_handle: unicc_ict
+    x_url: https://x.com/unicc_ict
+    facebook_url: https://www.facebook.com/unicc.ict
     linkedin_url: https://www.linkedin.com/company/unicc
     youtube_rss: null
     news_rss: https://www.unicc.org/feed/
-    notes: Primary shared ICT services provider
+    notes: >-
+      Primary shared ICT services provider. Official X/Facebook verified 2026-08-19
+      as @unicc_ict and facebook.com/unicc.ict; x.com/UNICC is a different organization.
 
   - id: un-dco
-    name: UN Office for Digital and Emerging Technology
+    name: UN Office for Digital and Emerging Technologies
     tier: 1
     relevance: action_62
-    x_handle: UNDigitalEmerg
-    x_url: https://x.com/UNDigitalEmerg
+    x_handle: ODET_UN
+    x_url: https://x.com/ODET_UN
     linkedin_url: https://www.linkedin.com/company/united-nations-office-for-digital-and-emerging-technology
     youtube_rss: null
     news_rss: null
+    notes: >-
+      Official X verified 2026-08-19 as @ODET_UN. Registry handle @UNDigitalEmerg
+      returns HTTP 404.
 
   - id: un-oict
     name: UN Office of Information and Communications Technology
